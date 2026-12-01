@@ -9,8 +9,57 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-11-30T02:58:16.971Z",
+  "lastFetchedAt": "2026-12-01T10:13:30.015Z",
   "items": [
+    {
+      "title": "コカ・コーラ、沖縄県国頭村と水資源保全で協定 赤土流出を抑制",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oWmhGXzBKdHg4YXI3T2ZIQnVjLWxzWkM2OHUwbUJySXZUdU81akx6SXJYbVo3Z0E2RzU0bHA3TzgzcnNGRnh5eGlaOW1WbEJEM0hMU2c1YzZodmN0S3hJNE9vajNFNzJmellBdA?oc=5",
+      "date": "2026-12-01",
+      "publisher": "日本経済新聞",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "就労支援をPR 北部3村の6事業所が出店 12月11日に国頭で「やんばるマルシェ」",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2o4cUlqd1BxRnFGbkVjLU5lczRXTHhIUm9HRWotUzRYWWhEQXp4Q0o1NWsyTDhDYUFnM0JpbTByN0FtcGtXRXY1Sm5uRUNmQTRhSmR6SEZqUGQzS2c?oc=5",
+      "date": "2026-12-01",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pU2tfdDlVdzBZbmctM3hDM2Y4dHlHTUdPLTBzS0VoUEFUNWRUMHR2MnoxcUVfb0FBZEEyNUZXdWRNRjNBdXg1ZXV6X1dVV0dWMmlqdUNweEh3bkJGNDVmamFjMDBLMVlwQ05sdUtTQlQxZw?oc=5",
+      "date": "2026-12-01",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "【レベル４土砂災害危険警報】沖縄県・国頭村に発表 03:53時点",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15U0haaTRFb3JEOXlZa3hxUTA1aklFaXN5akxLOWZHVnBzMDVIOFktZVhnOXIyX2gtVUN0ZzJhS1RLS2FLTTlkSUZDYWNnZE4xYnFGVElWcw?oc=5",
+      "date": "2026-11-27",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "【レベル4土砂災害危険警報】沖縄県国頭村に発表（03時53分時点）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TbXFabF96VlJ5R3pDMVBMNzd1cGExVFprVmJZU1pRaE5BY2tMQW9JZEI2VVF0SmJHT29fLVFxZFFyNFhqSUY1MXFfTmpqLTh4NEowT205REkwakVVQWFZ?oc=5",
+      "date": "2026-11-27",
+      "publisher": "千葉テレビ放送",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "沖縄で異例の線状降水帯発生 1時間に79.5ミリの非常に激しい雨 一部地域にレベル4土砂災害危険警報 国頭村では地すべり",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ncmF2NXlKMjJmMmtFWjNhdHJWVUJVQ0NPOXVTcW5fM0NtSU56VTlPcFNwQlpLQ3FFdkhSWHp0UHROMjJlNngwUWo4NUxrUnVid013UHZ0aWdYYXVIdF81X2pvTUVCanl3a1Q5VFdn?oc=5",
+      "date": "2026-11-27",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "【レベル３大雨警報】沖縄県・国頭村に発表 03:32時点",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeldndXcwMHEzOGVRMHdiTzUzMV9jMWRKSm1vZE0wY3RycXViSmhDWkh0YldQS2tGUElndWxQN2hWX2xpM2UtYlphMzdDSDNmdWF2WVZSSXFQT3FGSkVZMXJTZWRXLTJ1ZnJ2M1N2UklEZkZ4cmxfUUhMVHVzNGllTg?oc=5",
+      "date": "2026-11-27",
+      "publisher": "UQライフ",
+      "firstSeen": "2026-12-01"
+    },
     {
       "title": "北斗会１００年大運動会 国頭村出身者が集い交流",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EbXZRQUQ3VEJMcTBaQkhVcEdQenlMWjZMWXpLczdMWjB5bUFGdl82WmhjcWhXcXdUZUl6MlJNOHdJMmZuQTdwMU96RjJwM3lraGd5TF9sQ19YWWRpbGc?oc=5",

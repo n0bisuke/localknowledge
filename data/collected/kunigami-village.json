@@ -9,8 +9,14 @@
   },
   "method": "feed",
   "feedUrl": "https://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-11-30T02:58:16.971Z",
+  "lastFetchedAt": "2026-12-01T10:13:30.015Z",
   "items": [
+    {
+      "title": "令和8年度（第1回） 国頭村特産品コンテスト 出品商品募集！",
+      "url": "https://www.vill.kunigami.okinawa.jp/k_kikaku/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%ef%bc%88%e7%ac%ac1%e5%9b%9e%ef%bc%89-%e5%9b%bd%e9%a0%ad%e6%9d%91%e7%89%b9%e7%94%a3%e5%93%81%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88-%e5%87%ba%e5%93%81/",
+      "date": "2026-11-20",
+      "firstSeen": "2026-12-01"
+    },
     {
       "title": "令和８年第６回 国頭村議会（１１月）臨時会の会議結果について",
       "url": "https://www.vill.kunigami.okinawa.jp/songikai/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e7%ac%ac%ef%bc%96%e5%9b%9e%e3%80%80%e5%9b%bd%e9%a0%ad%e6%9d%91%e8%ad%b0%e4%bc%9a%ef%bc%88%ef%bc%91%ef%bc%91%e6%9c%88%ef%bc%89%e8%87%a8%e6%99%82%e4%bc%9a%e3%81%ae/",
