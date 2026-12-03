@@ -9,8 +9,456 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-02T17:02:36.231Z",
+  "lastFetchedAt": "2026-12-03T21:12:29.607Z",
   "items": [
+    {
+      "title": "沖縄県名護市の公園にあるスターバックス すぐ先に広がる青い海の景色に「オーシャンビュー、いいですね」",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqakdWZFBNUkpLM01yRlZwa1hxQjJkYVJTamRaTE9nMUM4Y2FuT1FBcElTazFqZ0hnUnNPaFh4YnNuTVJ1QlcyNnVPYlQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "LIMO | くらしとお金の経済メディア",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "設立５０周年で式典 名護市商工会女性部",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54VVR2NnM4U3RabktxTmhaa3ZfM2hnMzI3ZmxJRGY1RTMxLXBRNzVUY1pGekQ2RHFLemcwQV9LM2VzMm5RNndqZmFWNGwxNHRaR2lJenFkMnlHUUxyd2c?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「琉舞の伝統 次代へ」花房保美琉舞研名護市城に開設",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PaVBiQ1l6b2d0M3luNS1wRU95cXAwNm1XNE1KYU5fdm4tZ29aM2x6em1KdlVZeDBOZmlYNDFWQXR1eFFRZktXTFlQZVFGbFpweEhIVkRaNmFOeFYwdmc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護で職業体験 来月キッザニア 申し込み今月２７日まで",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMks1dE0wV2NsNlBNNGdaNF85Wjk4RV84NGtkNnIxVUZoVnM2QzVIWEgxTmhKUVl0aWdJUGJLSHR4d2FjWjNoM3FhQXExSllteDJTbHdtc2JfRVd4XzY5Yzhn?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市数久田の農園で銃弾のようなものが見つかる 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQQUdaQjhjSG9yaFBFTHgyZ2RLREtJMEowUk90WDJEZXExM0R0VXRPV3QwZmQ4Q044TjBwdkNkUmdHcktqUEl6aWp5OEVDU1hrMlZSQWFIVlYwc2VQSk5ZeHpGUWd1dG1xcjBGYTBQTmhuZmppeWJ6RWljbVJKWTg?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「情報収集を指示」 「銃弾」発見で名護市長",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oU1NTZ2lrXzFoNTNsRGdveG1XYVdtS1IzUkw4ZEJNWGhaci1obzItbXhmSHhMek9Bay14MHlUWkhBVExBVDUxSWJXMlNucjlDM3ppY2dwWXFXTlE0SW9RTg?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "【速報】「50口径の射撃を一時停止」 名護市のビニールハウスの銃弾らしきもの発見うけ 米海兵隊",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rV29kS0htZUlieXE4MTdnZTNOczdaa1Z2TFBGVEtKVkF1V0dwS0N0QjA0b3dGdjdreUd2SE5saDdlSGV3c1hOQTNYS0F5RGpxSElQd01LUQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "日本と地域を進化させる挑戦者に、名護で出会う。TSUNAGU CITYのプレカンファレンス「REGIONAL INNOVATORS FORUM 2027 in NAGO」1月28日開催、登壇者を公募",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWVJZNnFJR0xNeF9TWk5JRVUzTGh5bk9aZXVoLUtGQXZSUTNxSUQzYThoYk51N2cwNm9pb2tuZU9ETlA3MjhualllRWVnQ3BkcXMySVNHWGhBazExc0E?oc=5",
+      "date": "2026-12-03",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護・安和小の4、5年生が稲刈り体験 自分たちで育てた米を収穫",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQWxRMXZ3U05yZXNpNjJrejdUY3p3UmlMZzYzcGpkcXJnYzFlUTRDVkloODhVSGt3SnZPOG80NFZJVUdkMUQ1MTBMbGFLWGRMV2c?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "＜社説＞名護市数久田で銃弾か 真相究明し演習場撤去を",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBha2FTUFJqcjJ4LVdKejl4UDlwaWtDSGxCV1RjTkFlekxDLWZ1ZHJHTjJ5M0ZLODdBWXhydnZOd001MlNaSkNoZHVtQQ?oc=5",
+      "date": "2026-12-04",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市数久田で銃弾のようなもの見つかる",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81VEstVjZVZjlCRTUxR2NjZ3VTMWc0ZlpaYzVXZzRmajVWQXZIclY0UVBobkJWckJSUU8xcU1VcE5LU3B1SE5CWUtmNEpxUQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "FNNプライムオンライン",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "消防士など20種類の仕事体験 名護市で「アウトオブキッザニア」1月29・30日開催 参加者募集、12月27日締め切り",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeVQ4bWR5M2hhQlNFaVFmaWdwTTFVT1dUTU1rN0REWXFpcW5MRlVkeThudFFKd2VXYUxCenNkZWZwNVdObUNVMEh3MkxOb1F2SEJxeUZYRzJHMWczUmlPZlZHRFhwdzFUQ2tORGVWMElKQWVCbFlSNHZjYUpjSEVlc3VMSdIBiAFBVV95cUxNRks0ZTloczRudVFHNXhlN2t6ekVRXzNUYmR1SUdjRFZaYVVobzFmR0ZPQ3c4bEsxY1I1MGU0TndJWHBlTDJrbjBTT2l3X1c1V2s0b2JkYnhDNUVZUzlGZzRMdVZ2V00weVJlUFB6U3doRTU2RWdyOW5sWWpiay1uejhJOEg5LTJx?oc=5",
+      "date": "2026-12-03",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「TSUNAGU CITY in NAGO 2027」、全24セッション予定のうち第一弾11本を公開。面白法人カヤック 柳澤大輔氏、JUNGLIA 佐藤大介氏らが登壇",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZUJOLS1xTU1OeXNMbnpTUzZjSGIxQ1ktaml2ZGJkamlqMkg4aThJdlNKUkRLOEo5T09VcWk0bzZtRVZjZlVCSEpUN1VCQ3llTHRhMlkycGxvdkhEemYtNzJqc29kVXNGakE?oc=5",
+      "date": "2026-12-03",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "沖縄県名護市の農家敷地内で銃弾のような物が発見、射撃訓練を一時停止 (2026年12月3日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDd0JJdjgzNml0YUVodkFQWTRiYXU1Wm05eFc0cWxSM2h3b1BlZzZDdG5sUmhXVXhmaC1FSmNvSHZHUEttanJoOUpjSmVNSDNLTXkzeDczNk9rUjJTelE?oc=5",
+      "date": "2026-12-03",
+      "publisher": "ライブドアニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "最優秀賞は玉城さん 名護市で秋のらん展示会",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IbzFXMXNBc1ZzREt3NG0tSW5raVVGODBOSGJrYVhWODBuOTlHYUE1RTMzQ0VvdHlraFVkVWlhVk9PWnVqOUNyaFpRdWc2SDk0V0YwcjZ2Nm1vbHJORHc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "納税活動に貢献 個人や団体表彰 名護税務署",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6M1UtaFI3WlI2RGhpWXZPaHhXeG5UOGJPa1BTczkyWmFyZU4wRV9HQy1rcmdGMFJmdEczZWVaTUNMUmNFZURIdWRSRDVDaHc5Y0hmeWM0LUVXYzlheHc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「突き刺さっている状態で3センチぐらい露出」 名護市のビニールハウスで銃弾のようなものを発見 8年前にも",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tOFNuR3VxcVRpYkpvWk55RUpxUkFoTEJIeFVWUHlrRVhLbF90b1UxYllnOVlqdFI1RWFiM0I2RG5RRUZ3d2ZSR21aeWJZUUtXUHFyb3Qwdw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "スパイス身近に「楽しんで」 香り豊かな料理や飲み物名護で催し",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SbFltRE1lWWxrSGg4SUVuRDltaWhhUC1kYzh6ejdRZUVoU2w5c0czVW95MnlRcFpmaXYwTERFRkdQMEtuRktUdGhWZkZJTHRONTJTR2pOdXl0MXJIb2c?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市の農園の鉄骨材に「銃弾のようなもの」…近くに米軍キャンプ・シュワブ、以前には流れ弾を発見（読売新聞オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90Uy1NS0NhRGNJejVGSEJ1N1VqQkdxRkZLTTkzOFBGNFNCLVVrUzAxOEhkcllDWW5QUmFsWXdDa3F2NExqS2xpckljUEFId3A3RFRoYkdobDBYUzkzVk9tSHlOMVA3REFHTTRzYjFZTmFEc0tXZk9sS3BNTkJSdFU?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「銃弾」発見で訓練停止 名護米軍 近隣の射撃場",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xX1ctXzUwMWk4SXNsZkhZLURBUWVZQU9lbXZlODRzY18xZ1B3SFBuQVpJakhWY0JWY2xXMUN0dkhOR1p5ZEdMa3cyek1pR2h4ZUlZYUdFM0ZfUHFZUWc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護の「銃弾」、古謝知事「今後の捜査注視」 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNWFGR0NaVE81YlBVWXJsdExFVkg3a2FDV1JVOUpxZUNwNmFqQ3N5aGx0OHl3RDlBUm1HQlplbzZTbE5CSDBMemIxMkY2a2ZRWEZ3bnBtRGh0ZjA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "農家「また銃弾なのか」 米軍の流弾被害があった名護市数久田の農園で発見 2018年当時の物か、それ以降か不明",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hanFZUGd6b3haMWJ3OWxsY2NCZGp2NHlzYU1NaWFOUlMwTzBfLUVBSTZjeUtuSTY1UVVIcTVTQnZETFJsNDVybV9GaENHYnZpR29oQy1jcXRGWGNwZmc?oc=5",
+      "date": "2026-12-03",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "＜社説＞名護市数久田で銃弾か 真相究明し演習場撤去を",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwbWR3aFh4MzdFX2M2SXJvckVtZFBYNVZ1UzVsNVdueHBPWnNrckdZMWU5a2gxcHBWX2JjbWZEYU1iaWF1SEM4T0hBcUxqWW16NHVwZC1PMVRaRFgyM1duQWdB?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "消防士など20種類の仕事体験 名護市で「アウトオブキッザニア」1月29・30日開催 参加者募集、12月27日締め切り",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSZ0ZCcEl5TlBGd1E1T2Q5QklpNzZtRTJGYXlKZk8xZ293QWM1VTZxbm1mM2lIazVEZC0yTnd4ZUFFdDlWZ0ZHV2xMdFdVTnp6T1FFR0NZcW9fN21JNnc?oc=5",
+      "date": "2026-12-03",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市数久田の農園で銃弾のような物 鉄パイプに刺さる 2018年の流弾事件現場で再び発見（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0QWY0QVN6OGRyeGhuZ2VId3hJYlBTWHk3cGE1b2dzQXJBRGRSQXBFVlBQMERfZWxpbGVMakZZb1FoZnRBUFVSbk1ReDFsNFY0anZlcjY4VVBkUVZteUlxRm93N1hSc1hvQmhnb3hWTWxlZU1rRm5VOXR6eUp1bTQ?oc=5",
+      "date": "2026-12-02",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市数久田の農園で銃弾のようなもの見つかる 8年前と同じ現場 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdDFDTG1POTJIRW5qN1RjcnBYcFEtWWQxZWZQUG0wMkVQTURVRkdkWVpPcXBkeTNFbWxKM2plY2JaQUVPVk1aeU5VRi01el9iV3BoRlJ3WnJkS1JpX2M3NHlQSkI1Ym1YazMxZVhBM2ZXdEItZUdHQllIRDlPVlE?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護の「銃弾」、古謝知事「今後の捜査注視」 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16cTQzb1NoNHpDRlVPRS1hS0UwalZUU0xqcFdvOXZxaHhWOHVYay1BSnN6VklicU1uUVZrTHBzX1dNaVkwNEo0VndsdVhVcFROazBRSkp6T3RkVEZwVS1OZ0xmLTRuZzM4b3Nab2JxWDY3TUc1VzJUTjFuZDd2emM?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "消防士など20種類の仕事体験 名護市で「アウトオブキッザニア」1月29.30日開催 参加者募集、12月27日締め切り",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tTE5lVTEwZHZUVVUwOVpJSkkzcnF0YW1hakloUXNXTlI1VWpGLXQyLUpwcTBQaDF4eDJMakZFa1JGX3FnQXhMQUxXbldJVUplN3BCSE9BNndVbVBMZFNESW5JRnlIV3NId3ZUYWNjamFoLXdlOGRFbw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "解説 名護市数久田の農園に銃弾のようなもの／2018年にも同じ敷地で",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YS2wweHVOQ2J1UXlNWEtkMnRMbDg3UkdtemFQYXFObDc1RThENW9RM0MyWC1McmkwQXQ3aHVweUtyX1ZHX2l1U09IN0lTWXEtMGxvMnM5enF6dw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "QAB 琉球朝日放送",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市数久田の農園で銃弾のようなもの見つかる 8年前と同じ現場",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYTBjQXdkbHNvVXhwNWs3S0VyNnRkS0g2aGFka29pelpmVlpnZC1XTTZiX1lpUGF5V1Iyckg4a3lKM0x4dS1KR1E3Qi0xZk5hWDRkTVNOR3JjUQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "QAB 琉球朝日放送",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "沖縄 名護市と沖縄SV包括連携協定 地域活性化など取り組む",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VMUNRTGdfU3VrbWJLdE5LeGo0d0o0cS1OWU9kQnNFWFVnY25LWHU4VldnWkRCZTdyTWhEckUtU2U5S1FCUVlIcXpJOW12ai0wTGk0aVBTcjRzM01nV2FF?oc=5",
+      "date": "2026-12-03",
+      "publisher": "NHKニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "消防士など20種類の仕事体験 名護市で「アウトオブキッザニア」1月29・30日開催 参加者募集、12月27日締め切り",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90TEppN0NNWEVlUUdKUG9Ob0JCcjZ4d3dYSXRsajQ4c0VwSlNJSF95NFFxMUtYUXVFTVYyUUJGZWkzdTNUMUpZbjZzdw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「突き刺さっている状態で3センチぐらい露出」 名護市のビニールハウスで銃弾のようなものを発見 8年前にも (RBC琉球放送)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1hRNWJBdHFEVHJybGw1N3ZhTXdQdE5fM0JJbzk2MWVLd25faXFsM2FkTWszLUdSMWJiYXFOdGZKQXRtaFg3WkVrQmpUUGF6eHpQMWZHaHRjd3RLQXZwWWpaaDdRbWhNQl82TGh6MV9hYmlxRlIyUm5Xc3BQY3RrWU1MSlJBRm10RXY2Vkd3?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "米軍流弾 過去何度も 「看過できない重大問題」 県議ら究明訴え 名護数久田の「銃弾」",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JZlA3TTZuaTRGOXA3eHU5dHBES3VkSjBPSFFkTl9RUjZBNzFOWlBaN0JfT0ItaWd2RXpYMEZyeU4wM05yNFhHbTl2MC1HaG53eC0xVlNqSWlyc2ZBd2c?oc=5",
+      "date": "2026-12-04",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市の農園の鉄骨材に「銃弾のようなもの」…近くに米軍キャンプ・シュワブ、以前には流れ弾を発見",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04cFQ4LU9udFFtSWdLclJkWEgtTERTemlJQ1lQb0stOC1iUFppMGNnU3hEWlF3YTRNQ1JPcWhERFY4aEhIYWE0NWdOcXhPdmZDQlo5NVBXYUVoSFltdncyTlJWMU9ndjFmZ0s5VHVrOU0zZw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "読売新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "沖縄 名護 米軍基地隣接する農園で銃弾のようなもの見つかる",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBncHBJWk52OVdTTlBYRE45NHR6WmlOVDBVZXQ2X2k3VDhqMzQxUVRPUEpfNGhJdHY5aWF5SW5wUVFGRnM5Uzk4ZGw2bWdwRWhGVFNSVkxPUGtoSGg2MmNF?oc=5",
+      "date": "2026-12-03",
+      "publisher": "NHKニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "米軍、射撃訓練一部停止 名護「銃弾」発見受け 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tWTdRRHZiQkVYM01qbW5Lck9taW9DZ2JCWWkzbC1GYUh5VTFMM3E4ZXdtLTlsaG8xZmxUbkFva0dHTTBuNllucmp2Q280VDVmdkNMY0JGSDNXaDY0NlpDMg?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護・安和小の4、5年生が稲刈り体験 自分たちで育てた米を収穫（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSERyMUsxMk9fd3FhV3dxTXQwM0lIM0lYN1VIaU1YbFYwRDdvQlkycHpWOFRRUUt0eGkyVnkxR0w4TEFRUzNoeDZkR3g2UUhmdEF0b3MxX2JSLUFUQ0xraU10U0JtbGt6SHMxeUd2aVljM240eXp2T1B6QkZXMVE?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "知事「今後の捜査注視」 担当部署に確認指示名護「銃弾」発見",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9udU9WWWpTY1h5TjFFWUVrVF96b01hQjZmUWNDME56R2NQblQ2alhhQ19nczlyZ251SldMdTBiYmQ4UXhXLVY0OWFiVTFYT01BQm0wVXN5bXduWUlKWE90MQ?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "地域社会発展向け協定 名護市とNTTドコモ損保 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04U0VoenRCd0plWDdyS2hEWDhxMjhzYks5bzZ4aTFaMm8wd05ndVJBSVVSRWtvNjAwRXdHMGtmRHBrdHZlR2RrVDNqd2U0OUFvQUc4VjVZV0YweXJ4b2c?oc=5",
+      "date": "2026-12-01",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "日本と地域を進化させる挑戦者に、名護で出会う。TSUNAGU CITYのプレカンファレンス「REGIONAL",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XU19lUjFLQll0Qk1wNjlENzFoNmVVbzdmSWRmTjFRNzJaQi1RYWRrM3BBOG5mczhaTmZuRmdKQWQ4Mm5neXBPbGcwRU05QXRjdHd0djRxeEpKc3JKSWY3SnBlekFkY3RLb3F6S2lTemNzcEE5NUMyOA?oc=5",
+      "date": "2026-12-04",
+      "publisher": "ニコニコニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護市の農園の鉄骨材に「銃弾のようなもの」…近くに米軍キャンプ・シュワブ、以前には流れ弾を発見 (読売新聞オンライン)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3pjZ2hnLWpneEtKM1FtQl9yTnhISVpYV2VoU0VTNDI3OUZoTnlfQVdDdnlmdVFKYlc0Z2NlSXRZSmVSVFJWZW42Z2QwNlpjdWJWcmpKUlVnQzdHS05Vb01WaUNRMlI2RFRtQWViS0hzTzMwb3FNMmhsSEpveDhlU2ZRWF9YaENJbDBKcS1R?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "［社説］名護の農園に「銃弾」 事実関係の究明を急げ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsRWVPNHNPaHBvZDE3NHFXOVJSZ2ZlYmFKUEZaRFpaZDBaUGJBYkNiZ2JuXzlwSXNwdW5lOURtX1VHMGZRZkpoQWdMcU8yeUxpVHhvckZiTVVSLVdsZ19CbWJHNUVFMHNIdGNZQmZn?oc=5",
+      "date": "2026-12-04",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "［社説］名護の農園に「銃弾」 事実関係の究明を急げ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWkkza19ySGdIYVB5MHZ2VEt1YVU0eWF0ZmpUQkU5S0hOU0lCRS1vOXlMS3Y5MVpOdjlDT0xhZWlfYmxCUWEzeDZBYw?oc=5",
+      "date": "2026-12-04",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "［季節風］",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aVjV3d1BMYWEzRmUtRHJMTDh3RWx4X01zc21ORXowSzZ0Q0tGQ181MHhXM1BqM1BtRWVIeHI5bmdqUFFBNV9xNUhjald4VjRPamVlaC1sX0xvVmdfRnc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "稲刈り体験の様子",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YR3ZCNWJJRklzWURlTGdlX3NOYjBydHpqZzJUNlpETXpGZWNraC12TjM0RWhMTE5pNGcxek1kUGFvOXpNZmdjUFh6Q042LVFrdEhCZlBn?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "トニー・レオンさんが来日",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JZGNfUmZleF9CN1ZmOG5rSmZjOG1WaXhfcnFmaXpxUlZ6M3c3d05PcEktR01UT1Y4Z21NUWNENlpYOWhsWDUwcURNem1VdkdIMW10Mw?oc=5",
+      "date": "2026-12-04",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "児童らが育てた「羽地米」",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieHJjTUdrTVlhWEJhWWlScEVzRzZxQzFvZUtPOEhUenVrZVF3dDdKQmloX0tmaVZOMG1DVW1SSlFKZHlmcTJDYlBfNlFhel9pQnJOemhn?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "年度内に会員１００万人目指す",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EdFJ5NXI1NW53NkFlbl82bXdKSzhrWlhGOWpuNnN0dnJYeHlZbkw3YVE4WVp2a3ZkcTAzR1JqTUEtZnl3NFBZT3NFbHdXR1V2QksxSA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "野外スケートリンクにＳＡＮＡさん登場",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40UDQwSWFmZkNydUtKcW5tVnR5LWs4Vm01Uzd4WlNrRjJnUlhBYWlHY3V3V0N6eG5fQTBtc0duV3MzT0I1WlBVcW8wSGhHbUhZTGp0OQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "［社説］名護の農園に「銃弾」 事実関係の究明を急げ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjRNcE1rN3Q0VW5rbzhfRTZtRnplVnZicVFZZGJCaGpFYmM3eW14TWJjc3BndGUwVW1XTWFoTFIzTmdXUkQweEZpNjZrMWxIMjhpeDF2Sk8zcV9UQmxVR1RSRktjMFphMWF1bEIyRS1Cams4cDFkbTB6T0wxS3MyREUyMNIBiAFBVV95cUxQdUZVTzFMQ2V2NHFmcUREUld2T3poZkhhRWppVDBJZ19hbkttNVE1bDdtYmVsak9ZN1JWWWhWclFxVTlNTkhyd1pmYmdUd29BLVlxVnBLMmlLUS1Td0Y0WFlQa0ZyMGhFU0RVSTJ5aGNYNnpKYm1sZlNVMDBrV3JJSkNJS05fRTZk?oc=5",
+      "date": "2026-12-04",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「僕の狂ったフェミ彼女」が実写化",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WbDV1RjdQdFVJelJBN2FnN3d5NDBjTzJUbm1ZYXNPY0JuYXd3dHJlWm12SlQ2Z2VGR3liSTNOaUN3bFFySWp2ZXhuUktwQTZ3QS11aQ?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "再生数世界一はバッド・バニーさん",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByX1Q4bTRzVEFjbmNQMG9CUEJHUUFOd1dVWUdhYmM2VF96ZWduYXNjcF91Si1yRlJBZVVib2NzdE5QdzU1YWlabHZ4YlZoM1dqUmpySg?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「TSUNAGU CITY in NAGO 2027」、全24セッション予定のうち第一弾11本を公開。面白法人カヤック",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZ0xCbU82bEQ5MFZwbV94WmtwZlUwSTcwVmc2bnJ6VURkYktEOXdmc0NVRjdhM04xaWRZa0o5MHd3ekp0YW1sY05FaHg0UEtidi0zbWZzT19NSzNKa05kREVnMGVsYnJI?oc=5",
+      "date": "2026-12-04",
+      "publisher": "ニコニコニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "「ＦＯＤ」ドラマのキャスト陣が登壇",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4ZDB6UUVCZVJuYUNJWUV5QU15LUxkUmdyc19sck51aFB3YW9ibjlNVmZUb1JxMjVJLUl2bWNKLW5uU296Tm5VbDJzVzZhbzFneDBXVA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "岸本さん、比嘉さん最優秀 名護・二見情話大会、14組競う",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01M1A1eklBZDdQQkZFSTIyUWVySTQ1WmJXaWdacWgyd2wybmdiZ2xtMmVpZmtHY3c2NXd5bnhWejllR1JFOXpjV1RZU1hsalVNS1EwdzNTUXFRc0pfNmc?oc=5",
+      "date": "2026-12-03",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "１位星野世那投手と仮契約 プロ野球",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JSFNyaVRyZUdUNlBFbHdER2FocnRhWFl2TnZWMkx0RzM0Qm15VG05X3hPdDRaSjRVanRTYTJ6bHY3YnJHcjVOMm0yandWbnFuYVppXw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "ドローンの「チャーター」可能に",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YSFoybVB3LVgwUVUydjBERExJaG9UVlBHWjdPcnVsY2llX3BNX0FaSE9pLWc5NGhINlhWQ0dKb05HZjdBcWEtc3NLSXpHWHpscFV1Nw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "名護の「銃弾」、古謝知事「今後の捜査注視」 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tZTFwYUtoSDdVUG9hcE9qS21tb2Y3bEdudGJNQlp3aGZTNW9MMnpUZVZMZzhIdks2bFZaWGctM0FNZTR0NVlDVWlfMA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "【レベル3大雨警報】沖縄県・名護市に発表 02:00時点（TBS NEWS DIG Powered by JNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00QVNzZmh1QmtQb21iSG5MWUN5NEtNYjJlN0lweE1KdDBFdGxodGkwYmZGMG1IeHh3QXU0Q1R5RjJId3ZNdndjOFpISm9PM0MzZjdZdEIxQy1wQlhDczIwWUNJZTB1UEpwSHE0cDVFaERjLWtDWmd3UFhCdE9uTk0?oc=5",
+      "date": "2026-11-27",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "【速報】名護市で銃弾のようなもの発見 8年前は同敷地で米軍の流れ弾発見 (RBC琉球放送)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQREViM0poc0xYVlZpeGVyX2M2WnMtaW91RXJvd2ItdGQ1SW1TalFQWmplSnVrWnRORkhyQ1NvNEYtOTNxVWI1VlNLREdESV9mUk1NT2NHSUZ1R1NiNFFPRlRmMGc0ejFNVlJDaGdxeHFpSnA3LURHdFFCYThFSXEtN0RuSWtpN1VUYmZWcU9R?oc=5",
+      "date": "2026-12-02",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "児童らフクギ染め体験 名護・山入端区ミニデイと交流",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FeGRYNF9MbnpDbHRSencwTkNVWm9IcTVfVUFXRkRfZUVxWVY3cHRMNW9jVlBCV2VUQ2dzTngwMHF3MkFvUVdsTV9KaWJKQ0d6YkU0UWNndVByQ1lXdnc?oc=5",
+      "date": "2026-12-02",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "失効免許情報流用、１０府県で確認",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wT3o4N2F5TW9jQkNjNmRiWFlHUXFDLWhpSmFCMW9MRHdfeHFobmFmeDM1c3JtNW5RRl9QRHMzcXJNcUZ1eEh6U3R0dzZ6d3ZzQWphSg?oc=5",
+      "date": "2026-12-03",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "消防士など20種類の仕事体験 名護市で「アウトオブキッザニア」1月29.30日開催 参加者募集、12月27日締め切り",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVlFkTlhpcDllMUItcjZXaHdJR0NEMnBrMGRpMDFNRS1Pa0VPYTRjNVVlQlZmQWhkVTJMVktSdFdjeDB2U1hUdFYxektqSW5uRkZHY2JJeDI0VXh1VVRKRGhxZjU5R3ZTcFRDc3pHbTdQYnZIT0tka0dxbGNId0ViRA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "UQライフ",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "銃弾か、名護市数久田の農家で見つかる 現場は2018年に米軍基地から流弾 沖縄（琉球新報）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wRWNkRE9ycGV4V00tZGtTMFc2SVpQUFVSSC05MFBOckVPTU5YVk80YUJ0emxWOThRSUs0MEFEUU1INzB2LTFWS3Rvdi1lN2tIS3FMaG9uU2hzclZsTkdRRHhSb3ZYeEhUWVJMa19kVEJXREhxeExBUXpaaEc1akU?oc=5",

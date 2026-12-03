@@ -9,8 +9,14 @@
   },
   "method": "feed",
   "feedUrl": "https://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-12-02T17:02:36.231Z",
+  "lastFetchedAt": "2026-12-03T21:12:29.607Z",
   "items": [
+    {
+      "title": "子育て支援センター「ゆっくいな」より12月のお知らせです♪",
+      "url": "https://www.vill.kunigami.okinawa.jp/i_kyouiku/%e5%ad%90%e8%82%b2%e3%81%a6%e6%94%af%e6%8f%b4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc%e3%80%8c%e3%82%86%e3%81%a3%e3%81%8f%e3%81%84%e3%81%aa%e3%80%8d%e3%82%88%e3%82%8a12%e6%9c%88%e3%81%ae%e3%81%8a-4/",
+      "date": "2026-12-03",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "令和９年国頭村新春年始会の開催について（ご案内）",
       "url": "https://www.vill.kunigami.okinawa.jp/k_soumu/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e5%9b%bd%e9%a0%ad%e6%9d%91%e6%96%b0%e6%98%a5%e5%b9%b4%e5%a7%8b%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e3%81%94%e6%a1%88/",

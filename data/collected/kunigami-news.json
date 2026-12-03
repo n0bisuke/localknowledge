@@ -9,8 +9,71 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-02T17:02:36.231Z",
+  "lastFetchedAt": "2026-12-03T21:12:29.607Z",
   "items": [
+    {
+      "title": "沖縄本島の水源保全へ 国頭村が企業と連携協定結ぶ（沖縄テレビOTV）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZDlLSXp3RGtEQXl1QV9ENGlURjdnaW43Y21WU1BFdFo0b1IzMlAtWThUSlZlLWI5SWxIbHd6NmluenVuM1QxOGplT3p2Qld0VUg0eU1YZDNFaHV6dm1NUVJrWUM4djJWaTNGWjlzcHZ2d1BDT3BlZGx1ODEtREE?oc=5",
+      "date": "2026-12-03",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "水源保全 国頭村と連携 コカ・コーラ２社協定締結 赤土流出対策実施へ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1eGtxS2FJaGFtWmo0U2VPUnVzS0FGeTNyUkptR0hxb0VzZ19mYldvODJiNzhud1ppNHg3TGlROGozUk5JN19COVBHQ1I5QUJpTVNBSWd3cUxaMnhUdEV4RnZn?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wRUZsY082VHpFeGk3SzdKdHc4RlFQWEtiQ0dXeXRiejdHT0pTTTJMZUVQaWlGV3ROVjBrbExDU1VFM20zcWhjeDNuX0lZWUdFWmd0RExweG5Lc0VuZ1E?oc=5",
+      "date": "2026-12-01",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "１５日ＮＩＥフォーラム 国頭村奥間小、参加募る",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTRUFZc1h1azdyd2Q5bFN0UVhycVY2UkJBVG94ZkNTOElWNXpUUnNfS0dNZXNhR3FNd3J5dlpKY2RYeGM3b0VvQ2lkT0RkSDZ1b2NLWlh4bHlvbndOdFhlOHhn?oc=5",
+      "date": "2026-12-03",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "鈴木 耕太 安波節（国頭村） 美しい自然を表現",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2Y3JFQ2UwbWR0V2ZaekdjalRNblRadjVpWVQ3NF9EQ21Zd2R0V0hrOVprV1dIOG45MWZwS0RHdWxNOE9BQnlCbFlYMndGM2hEbWU5dXZ3cEZNMy0zS0o2YzRR?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "沖縄本島の水源保全へ 国頭村が企業と連携協定結ぶ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGhINGN6ZDVGTFZ0LW1Jek9wS1UzTG5FRGh6SnNCMWh3eU9NUzlCaElrNllaczQyNXlBSTBrV0JUQnJuOUNIdmlqcm12S2JBTExYRTBBMTBqd2xoODc4Y19NU1VhUEpYLTBHSHBKSjlfSjZCUWxfaHVCSFluN2RWeNIBgAFBVV95cUxNbGhINGN6ZDVGTFZ0LW1Jek9wS1UzTG5FRGh6SnNCMWh3eU9NUzlCaElrNllaczQyNXlBSTBrV0JUQnJuOUNIdmlqcm12S2JBTExYRTBBMTBqd2xoODc4Y19NU1VhUEpYLTBHSHBKSjlfSjZCUWxfaHVCSFluN2RWeA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と連携 水資源保全を加速",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYS05UHpuMnFqMXFOTVd1ZEplenZneFRXVHlUeVlINkdLamh5blNMWmlSWnRZOHR0QWRnaG85bjB3Mm1XUUJzWEttNGZlRnpqbGZJcEJVQkQwbTdPdi1INGdCbnE5czQ?oc=5",
+      "date": "2026-12-02",
+      "publisher": "日本食糧新聞・電子版",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "ベチバー植栽で赤土対策 国頭 辺土名小５年生、講座受け実践",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRTBXQXh3LWk0NFRRRVRZY1lfbUd1ZHlFTVZDemV3S3BCRzl3azRJQVZHeGFFY2hKcGV5eVVHVWxhZ0s4R2o4M1BZVUFEZ2h5bkFFeGpLcEVXeFFzT1E?oc=5",
+      "date": "2026-12-01",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "【レベル３大雨警報】沖縄県・国頭村に発表 03:32時点",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15NVBNOHNKOEd6a3hpQ3ZiUjRPU2M5bjBDNFBpVWNHaF9aTTlpVHgzbkVjb2JfRzdCVjFaNVVhd2k4eWhvWmd4WlZPRWxFM1B1cTdhWmFWLUlIQXZjYWJTN2J4R2VqZ3dBaFBCLTdmSdIBdEFVX3lxTFBZbXA5Tnp3enJqTWV3am5NUHQyY2VHNVU4UUhvcGllLUxvYTNreEYtN2QtM0Nnckk5ZEZQRnJ3WkdJelMzdDdXNV83TTYzUG1pdzBCSHM2TXA0RHVidE11NW5tRTRmSFJpcWNXS1FxeFpCdzNt?oc=5",
+      "date": "2026-11-27",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "コカ･コーラ、サンゴ礁生態系を破壊する赤土流出の防止や森林保全を推進 沖縄県国頭村と連携協定 水源涵養＋課題対応へと昇華（食品新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15dmYwRjBDXzc1Rk83M2s4dV9keTFCUGhVOE5tTGhJbFQta2liME45aEVMVTJuaTNfX3BBRXIxU1dqVDJuQkpFdEozLUNEZ3VwZzR6UXp2a015QlBJMHp5WWdxd0M2c0x2Y1NueGtpSUlrMjRkMUtsYmpKcHZ6ZEE?oc=5",
