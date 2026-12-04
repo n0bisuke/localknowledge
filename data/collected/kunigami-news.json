@@ -9,8 +9,29 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-03T21:12:29.607Z",
+  "lastFetchedAt": "2026-12-04T10:49:47.745Z",
   "items": [
+    {
+      "title": "「水がなければビジネスはできない」コカ・コーラが沖縄県国頭村と連携協定、やんばるで進める水資源保全",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Mm1xVjE5LThRbTB1OVI5VXVoR2pFZU95bEVmSmFiSS13LWt2YnhtckdMNGtOc0dDS2hveFNySmFtTVpEeFBZVmNCd3h1TUt4b0dZMzlIWHJwUVlkN1IxMmptNy1TRElyS3A1Z3ZB?oc=5",
+      "date": "2026-12-04",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "安波節（国頭村） 美しい自然を表現 ＜ウタを刻む 歌碑でめぐる琉球芸能＞21〉",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaTnRBY1dPTmdud1k2d3N6ZEN3VHkwUnN4am1STzRfMW1fcEdGN2RUZXVpMzJ6bmluOTdpbW5DRzF2Ql9UMXJILVV1MERWMmNEUWJwYkQxVHVYRk1UZmxZ?oc=5",
+      "date": "2026-12-04",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "沖縄本島の水源保全へ 国頭村が企業と連携協定結ぶ",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zNHRrbHEyN2ZHTTJ3NlpILWdad1RjUV9uN0VkN1NCWGZWQ1VMN0lXX2RibVFVYWpXZ0xNWDRUcDM0aWQ0UFcxRnptOFdhdw?oc=5",
+      "date": "2026-12-03",
+      "publisher": "FNNプライムオンライン",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "沖縄本島の水源保全へ 国頭村が企業と連携協定結ぶ（沖縄テレビOTV）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZDlLSXp3RGtEQXl1QV9ENGlURjdnaW43Y21WU1BFdFo0b1IzMlAtWThUSlZlLWI5SWxIbHd6NmluenVuM1QxOGplT3p2Qld0VUg0eU1YZDNFaHV6dm1NUVJrWUM4djJWaTNGWjlzcHZ2d1BDT3BlZGx1ODEtREE?oc=5",

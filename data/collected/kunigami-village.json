@@ -9,8 +9,14 @@
   },
   "method": "feed",
   "feedUrl": "https://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-12-03T21:12:29.607Z",
+  "lastFetchedAt": "2026-12-04T10:49:47.745Z",
   "items": [
+    {
+      "title": "～里親募集中～",
+      "url": "https://www.vill.kunigami.okinawa.jp/sekaisizenisan/%ef%bd%9e%e9%87%8c%e8%a6%aa%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bd%9e-3/",
+      "date": "2026-12-04",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "子育て支援センター「ゆっくいな」より12月のお知らせです♪",
       "url": "https://www.vill.kunigami.okinawa.jp/i_kyouiku/%e5%ad%90%e8%82%b2%e3%81%a6%e6%94%af%e6%8f%b4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc%e3%80%8c%e3%82%86%e3%81%a3%e3%81%8f%e3%81%84%e3%81%aa%e3%80%8d%e3%82%88%e3%82%8a12%e6%9c%88%e3%81%ae%e3%81%8a-4/",
