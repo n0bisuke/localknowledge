@@ -9,8 +9,43 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-04T10:49:47.745Z",
+  "lastFetchedAt": "2026-12-05T03:08:09.669Z",
   "items": [
+    {
+      "title": "四字熟語を題材に書道教室 国頭 保さん指導",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OM25Cb1BMOWJoMmdMSDdpRnhpaFVZOUxNbXhGaHh2ajZ1V2wtc0Zob1I4YkM4TUh2M25UOUdyYXluNzN4VFB0OXlhNGJsNEFSV1hWa2dxZVh6cWE5N1E?oc=5",
+      "date": "2026-12-05",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "title": "「水がなければビジネスはできない」コカ・コーラが沖縄県国頭村と連携協定、やんばるで進める水資源保全",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUN1pmcTRxdTVVdUVpNVdmWGxkQlMwVlY1dlFPWWtJdFFjQW5tU2RidjdSMnJvUUx4U0syMkVPejdoaUdVc195cjdlbF96RDZvVXU3c00xZmt0Ni00?oc=5",
+      "date": "2026-12-04",
+      "publisher": "マイナビニュース",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "title": "［プロ野球］日ハムキャンプ 2月名護と国頭",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUHdyUWtFODBCaUtoTVBCNWVrSlZlNXFsQm03TXNmZmVRTUpTOW5CaEItTTRWQjA3MGkxSE9mWjVKZ09mbXhFSlZVeGFIR0lGRWFKS05qRlMySzFpOGc?oc=5",
+      "date": "2026-12-05",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PRW5pbjl5c080MFcycVgyWUZlT3ZpYkw1V29jWXVhbmxfLWctNEw5Y2tuQW4tdjk2dEtsQk8yTms1QklLUWNMQTVzWFlUcHFrYXZySTZUN1Z3QVN3SmlqM2JCbWhtUHpVNnc?oc=5",
+      "date": "2026-12-01",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "title": "【レベル４土砂災害危険警報】沖縄県・国頭村に発表 03:53時点",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45eEt3cGZiejZhdEpoY0p0a213Z2ZJWXBjRkZWb21TN1YwX1BMSjVua2NrNERfQ1d5d0w4TDkzV0kxdG1BWW1DRUYwbzlBUXNrUXBrUWt6YkZ2cV9wTVZuZWRlNDQtWXQ3MDFORVcta9IBdEFVX3lxTFBwTnhQSFdfbzZxTXJNWFUyS1phQklHN1hya3Nld0FfeHpuTEp0aHQ4R29MLXRWeG9zYkloS2J4VE9CZkF5R1VwUHFPQkdPTFB5NDAwcDZ4Q0JNbEJTZjhtYXR4OVU1T09aQzdlaVBLOWd2cjdR?oc=5",
+      "date": "2026-11-27",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-05"
+    },
     {
       "title": "「水がなければビジネスはできない」コカ・コーラが沖縄県国頭村と連携協定、やんばるで進める水資源保全",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3Mm1xVjE5LThRbTB1OVI5VXVoR2pFZU95bEVmSmFiSS13LWt2YnhtckdMNGtOc0dDS2hveFNySmFtTVpEeFBZVmNCd3h1TUt4b0dZMzlIWHJwUVlkN1IxMmptNy1TRElyS3A1Z3ZB?oc=5",
