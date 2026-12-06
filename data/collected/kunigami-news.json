@@ -9,8 +9,57 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-05T03:08:09.669Z",
+  "lastFetchedAt": "2026-12-06T02:47:26.920Z",
   "items": [
+    {
+      "title": "コカ・コーラ2社と国頭村が水資源の保全で協定 やんばるの森林保全や赤土流出",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5odmNia1oxN3l6cFJCYTlwZDA5NkhaM0d6MnNBbEM0YTRGRlp2SU9Vd283TFNyWmZHVzRxOGhoVE9JTzh6aHBYVHJCSkJmQ29jTmNHZTA3M0VOeDFsV1VlMEhiSWMxZTFLR0ZtRU5UWUhEOFZwZmpnOG1acVE1MDQ?oc=5",
+      "date": "2026-12-05",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94NjJFWDRHRFQ5aUEwZ29sV0RFOWUtcHdkak5qUTBlLUhSYXl5cG9iY09vU3pHUGFDcDhHS2JaU3VBczluc1hyWC1oemx6QlI3Q1JISmhnRlJoV2M2WFU5eGt2MTFmOFVFZ05ZT0VFSDdUY2s?oc=5",
+      "date": "2026-12-01",
+      "publisher": "宮崎日日新聞DIGITAL",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "コカ･コーラ、サンゴ礁生態系を破壊する赤土流出の防止や森林保全を推進 沖縄県国頭村と連携協定 水源涵養＋課題対応へと昇華",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XN1A3TVI3RDdfZEdaVkQ2RGpGYThjOUJZWXFJNk9ZMHZOR0NuRGxKWFZPc1EwaHBGWjhEczFGcG85MllHREhKV2RiajFqR3dZNTNqTzNjV1AwSXAtcVdLTGFB?oc=5",
+      "date": "2026-12-05",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "コカ･コーラ、サンゴ礁生態系を破壊する赤土流出の防止や森林保全を推進 沖縄県国頭村と連携協定 水源涵養＋課題対応へと昇華（食品新聞）",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM05SMzJIdUtNNHFtcXcza2I0ck5pZ0RZRUxtN3VLN05ZY0JMa0UyQmNmbXFaQnM0dmFhM2JXZHY3VV9XWExWWk1oOHp6ZHNJX0JZU2w5VFpHcURDRkh6ZUZoVzVkSmpIMlQxRjlLdU9PQ3pYLVFMR0FaV25vbjRmTHRsWDFuTy1z?oc=5",
+      "date": "2026-12-02",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "コカ･コーラ、サンゴ礁生態系を破壊する赤土流出の防止や森林保全を推進 沖縄県国頭村と連携協定 水源涵養＋課題対応へと昇華",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tR29OWXh6SzNDU1dxc1E0dFRyVnVaVTl5Z1BIbDVQQWgxcUI4UTJNc09JZW0tNUYzUmQyX0xSRjBrakp5a3B0WTNQSG11Z0xyazVwM2tvTUl6bkFDMC04?oc=5",
+      "date": "2026-12-05",
+      "publisher": "千葉テレビ放送",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "沖縄本島の水源保全へ 国頭村が企業と連携協定結ぶ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0VWdWxkNDRKdXVpV1NkanNTQkxMYnpJREZHZUtwVDJzdnFNMG44RTNQUlNBVlRtbHVmT1poUUg2YmJBTjIwMmdUamZXdGlfNVRBS1Jjc3psbXpDMVZNWTR3TVROcnBwMHpjemFSMTdYNTNWakRTamNtWVE4N01XNA?oc=5",
+      "date": "2026-12-03",
+      "publisher": "UQライフ",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "国頭村の県道70号で土砂崩れ 安波―安田間で片側通行に",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00OV9YVllQSzlyVlBHM3NFczlvUXNueGNURmk2YXF1OHVEbkRXR3ZMVjY4QmhBcHBQb09oaHhPUTZQNGhiczBaUlJmanlOR1lrcXc0b1pHRFJFR0ZWMmkyQUJmWlg4S0FOZU9SOEV3?oc=5",
+      "date": "2026-11-27",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-06"
+    },
     {
       "title": "四字熟語を題材に書道教室 国頭 保さん指導",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OM25Cb1BMOWJoMmdMSDdpRnhpaFVZOUxNbXhGaHh2ajZ1V2wtc0Zob1I4YkM4TUh2M25UOUdyYXluNzN4VFB0OXlhNGJsNEFSV1hWa2dxZVh6cWE5N1E?oc=5",
