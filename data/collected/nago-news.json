@@ -9,8 +9,190 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-07T02:54:53.477Z",
+  "lastFetchedAt": "2026-12-08T07:18:10.332Z",
   "items": [
+    {
+      "title": "48年議員活動 振り返る 前名護市議の大城敬人さん",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42dTQxX1hBVTAwRVlyZ3lNMm9EV0hmeTdxS09PNG5HSWE2dk42M1daVUQ0aEd6d1JSWWE2cDJuaXlJeHowVVZtaEhRREJWbk5fdkc3ejRBNEFwcEFRanc?oc=5",
+      "date": "2026-12-08",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "デザイナー・岸本一夫さんが手がけた名護市立安和小学校の校章",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTX3dQdElpdjdSQnBxTUk0cmZmck5LalREOWlYaUQ0SDVkSTdIdFR5Z2NieUU3VzUyZEdhM2ItSVpJcTM1Sk5JOGlfNzlkdk8zQU1PWDRB?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "小中学生がお仕事体験 名護、薬剤師や建築業など",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cG1aVVZ4VFZfaUhRQkV5SUZwNG53QnExWnhoR3RxNnQxY2hEZnBQWWhIeUlFMVdaQmM0UUdaUVFtZGdJX0x6Q2poUm1HXzhFWllkVzg0SW83V3BELWc?oc=5",
+      "date": "2026-12-08",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "【登壇企業募集】沖縄・名護で新たな事業機会をつくる「NAGO NEW STARTUP AWARD 2027」、本日より募集開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55ZkZvQy1MQmxnUmhlVXo2OUMtMW9vVldvUFdMeklFYU1nbWdFbktzeGpLWE9jeXJTc3NUelJXRjhNNlVzelRzZEpVWjc1b2d3Tm9xclZMeUhPdjdOa2Iyei1QMWlnWlVVcUpV?oc=5",
+      "date": "2026-12-08",
+      "publisher": "時事ドットコム",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "沖縄県立中学校 2027年度適性検査I・IIの問題を公開 開邦中・球陽中・緑が丘中・名護高校附属桜中",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZUxwcGhMQkljN3dXelItTEFlMGN1d0xfQ3o2N3l3MzV5YWNWcVZ3N185N042UkhiTUlIbFk0Vm16U25hZnV5Rm8wRUtCUFVManlxSEtSN2diRlJESmc?oc=5",
+      "date": "2026-12-07",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "【楽待】沖縄県名護市 1棟マンション | 収益物件数No.1不動産投資サイト",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjlYbFI2eWtoazQyYjRyeXE1RnBfZ0FnQ3BVdENqaFotemljUDN1MXFOb05LOHE4R2ZOOVZ3UlN3VWdNTFk4amJ0SDJDWXF6dFBLeHpvTmtpTHBNX1hZZThJZk5UdWUyU2p6ZkVhUjBlLUw1S29vLXZla3ppNC1GUzVDQ2VMQQ?oc=5",
+      "date": "2026-12-08",
+      "publisher": "rakumachi.jp",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "名護でデザイナー・岸本一夫さん作品展 「オリオン」「RKB」ロゴのスケッチも",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtbU1ZUGsyaXZTb0JtQS1hdV9uWGtYRk12YjI1c2ExaFllVXJ0R1VBaXJtQXJfZ3hLc0NoQUtxQjVldGI5NFAxck9Hdml6ZF9oZkE?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "辺野古の日常描いた映画「へのこのこ」見て語り合う 29歳以下対象、12/26に沖縄市で",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xOWRBeFVIZ05oOV83QmRTUGtteVAwX3JsMldNbVFSZDRlWGIyYTIyb3ZyVXRWaDhGMC1TUlRsbEZLMnpPVkgxN0ZzSzZkUXRvVmhGNFVGRnpzbnBxQ0E?oc=5",
+      "date": "2026-12-08",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "「オッキーとターちゃん」誕生 名護・大北小 学校新キャラ 地域にお披露目",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TRlhvaVNjanhiYXl4aFlBQjNqMEhJUG9fblloNkM5RXRsTnRVRE5HQU93akc3d0N4TjlPZmk5NDk5SlBGLWJ0S2ZTMC1XNmtDc2tYWUZLajV1YWZoWkE?oc=5",
+      "date": "2026-12-08",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "海砂調査項目固める 県、採取の総量規制巡り",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsanctZy1vRjVmY3UyQm43cWZHMVJicFdtN0hGRmJaWXVpbElSaDk5d1RtbVNGVXgtcVNUbmlRaXB0Q1pEM2dLLUZKaVV5NTdfYmVscXdhMUpKWVBJbmc?oc=5",
+      "date": "2026-12-08",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "クラシックからポップス、イルカのパネル展示まで演目多彩に 名護市民音楽祭に300人出演 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YS0pJcXJUWEZ1eEpNdkF6WHoxQ2JxT2xqejFvdFdxaWVfOGtuOHpoVkJKX2tVMEJXTEJpc3NDM2ctZFdwR204bDU4TGpjeWt2aERtSU5DMWM3ZmZwWUE?oc=5",
+      "date": "2026-12-08",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "池に珍客？ 溺れたヤシガニを網で救う 沖縄の万国津梁館 [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1bG9VYjVON3R4WjBjVjNiQ1UwRzExUUNPazlTUGNVTlhRMDVUeE00aFJmMHdUSTl1NVhvM1otWG9RY2VWSVJZM2RYWk44NEl3RGJNLVJ0SFpmUUJnby1iWWxnRE13WE0?oc=5",
+      "date": "2026-12-06",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "心安らぐ「未」の縁起物",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80LVRscVlUazFuekRvdElyTHBha25MU3B4TUpMR0VVMnpxX0Zfb2pZS1haVVlaU2MwRkFlRVZ5V2NGdk41TER6TG9kOVQ5VVFwb2g2eA?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "小学生向け職業体験、27日まで募集 名護でキッザニア 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNS1BWEtEeEVib1c3OWFTNm1qdFZDQjBZVmJ3b21SeGh1bXRxSGdaVk9jcEd3QTR1WTBPRGVqNi1YbzM2emRGeXpjcGM4MlotVldTTWoxX1ZsT3kxUUZydVc5SlAxbC1sZXdDSW9MbEt5ZHptQkRIZGw2eFcxNGc?oc=5",
+      "date": "2026-12-04",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "一日署長に秋元杏月さん",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15QnRMZTJ0S3ZodDFmbDQ0Rl9jTmxiQnJsRGo1QU1JQkNCSmJnaGJxTVRVaVR0TzBldlhOZW1fOWRXZy1KS1drTG9fSk9DQ0MyT3pZVw?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "榊原「息の長い選手に」 プロ野球",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RZk1oOUtQT3BIQk1ZNkxlN0hmQWdUS2EtT2I4M0hubm5aSm5COGtIdnNpUVF4azUtTElLMDJrWmw1cXF1VHQwalR6QVpnUXl1VVRqdQ?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "ソフトバンクが新入団発表 プロ野球",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5raURFYWRtS2xfY25vQ2FydFdwMjNMWHpUVzlCbWp3cVZPZTJMNDhPdXFUUUk4SFZDR0lsalI0NlRCeHR6aWtRZmVaSFhZSk92YTZTbw?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "高市首相、文科相罷免を否定",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZ01NQ0NGSDh1LUhxRHM5X2hyT2dwNzZ2ZUJ4VzN6Szg1dDR1QUZ0enVqUkxLam9Dbldlc2FCdW5DYkgwVUpaYjZsRmNqYkd5NVF4Sw?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "防衛費「日本が主体的判断」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05SDhCc05NMnJjWjkxaFEzOEo3MlBaTnJNMlJOWkJxRjY0N2hVNGN6cVU0TXRfZWVVMEtUc294eERlMGFZclZaWk5PcUphNktpZE9OVQ?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "そあいさん、ノーベル博物館に",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mVWNMcWJ2RlZ6b0FzRF80NjF2cXNVdmtaeXIyMlo5LXhKNkpwU0pTZHNPMDZxWGdnTmNkNXZ3RWM2UjdmWWlsQXJ3TWlhU1lLcHBHUA?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "国内ラッコ、大阪にも",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TMUxDZ21kS3NtQUJPUXBEY2drOEo1dGcxUWRJbnRWRjNoN0JvNzJfMXpyNGkyN09CMy1fYWczQnVCRVVVZTVqQ04xN2o1N0NGLWkyWg?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "【登壇企業募集】沖縄・名護で新たな事業機会をつくる「NAGO NEW STARTUP AWARD 2027」、本日より募集開始",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oaE5td01hMW9IYWFtV2Eyblp0cElFRUxGQ2JTWXpkRHlvaDYxS1BpMERYUVluR3lYS2xaR3JtdmwwRnhzSVBsem5ZUWlhTWdqNEI0aHN2NDZBZTRaR2Qzb0R0NkctX2JY?oc=5",
+      "date": "2026-12-08",
+      "publisher": "ニコニコニュース",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "勝利した柏イレブン Ｊリーグ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Eb2RPWGFsS05zM0hjNF9ZRXA3WUhueVNxOHFVeEQ1WUhub0NnOWFlT2ZSRldyRWFLTzk5M3d4UXNTMkZIUXc3NmZTaXRGSG13cTRDVQ?oc=5",
+      "date": "2026-12-06",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "４００年前の「寛永行幸」再現",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53Z056UFpmcXFfY2RJRUFCYUxPcUFqbll3WERmYmVqNXFRYk5ueHdFMG5MZkZnaGMtU3JvTXM2cE5lbnljZ1FfVTFZQ29WS2tnTVVHTw?oc=5",
+      "date": "2026-12-06",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "吉田雪乃が４位 Ｗ杯スケート",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdU1mSUZKY2tuNzVvMlRoZnhSa1hzY3RNOGU0VG5vOU5FY0YtdURlN3o0THlnSGx4VGhLYU1oakF5V0JjM2t1aDFVYVpIa1I4a080bg?oc=5",
+      "date": "2026-12-07",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "日体大のデルゲルバトがアマ横綱",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YdUtPZVJqbWVGMEduQ1BESGxkR05PWnlxNFd6ekpMNzkxY19sSExOcmFVSlRZQUoyaG5CeFlSaW1WSlRkckxqemJ0eEFGWDFaaDluLQ?oc=5",
+      "date": "2026-12-06",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-08"
+    },
     {
       "title": "沖縄No1のサーターアンダギーは？ 名護市で来年3月に決定戦、出店事業者を募集（沖縄タイムス）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvd2g1SUZWQzZVanltWDB2cTcxb2FoQi1PNVNDcktLelFucW9HaTQzemFTbnVubTVQWUlWVkMyMVQ2TDRKSTBWb2Z4azBrZGpQenFDNFdhNjRuZFFpSzRrSnB3NmsydlhITGpWVXUwcTVGUS10aDA0MzRNdTdVUkU?oc=5",
