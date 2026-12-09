@@ -9,8 +9,15 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-08T07:18:10.332Z",
+  "lastFetchedAt": "2026-12-09T06:11:29.124Z",
   "items": [
+    {
+      "title": "28チームが熱戦 国頭老連A優勝 北部パークゴルフ大会",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KWnFrQkZXS3h4QVh1bWVWMkd2bGpuOWgyUkFNZV9nVU9nOV9rdkR0N0JyZjZ2ZGRMYWIzTGI0Si1aa09vSlMxbnF1djl3NlhPXzRtVE0zWXJqeS0xUGc?oc=5",
+      "date": "2026-12-09",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-09"
+    },
     {
       "title": "水道水の濁りで12月分の料金を免除 国頭村、西海岸の大川山浄水場系等の一部で 沖縄",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94WnZ4aTRHT0xobzVMX1F6X1BuWDlaY0xCeDVMYzVvR0lmZDFORVo1SDB6RGdqalJleFZTRFM4QnQtcFFiaHlJMWYzYXlxeGlCZEJZLXdCS2VoRGpBdEFzdw?oc=5",
