@@ -9,8 +9,14 @@
   },
   "method": "feed",
   "feedUrl": "https://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-12-09T06:11:29.124Z",
+  "lastFetchedAt": "2026-12-10T09:58:19.761Z",
   "items": [
+    {
+      "title": "～里親募集中～",
+      "url": "https://www.vill.kunigami.okinawa.jp/sekaisizenisan/%ef%bd%9e%e9%87%8c%e8%a6%aa%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bd%9e-4/",
+      "date": "2026-12-10",
+      "firstSeen": "2026-12-10"
+    },
     {
       "title": "与那覇岳の利用のあり方懇談会に関するお知らせ",
       "url": "https://www.vill.kunigami.okinawa.jp/sekaisizenisan/%e4%b8%8e%e9%82%a3%e8%a6%87%e5%b2%b3%e3%81%ae%e5%88%a9%e7%94%a8%e3%81%ae%e3%81%82%e3%82%8a%e6%96%b9%e6%87%87%e8%ab%87%e4%bc%9a%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",

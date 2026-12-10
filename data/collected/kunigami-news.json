@@ -9,8 +9,22 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-09T06:11:29.124Z",
+  "lastFetchedAt": "2026-12-10T09:58:19.761Z",
   "items": [
+    {
+      "title": "１２団体が多彩な演目披露 国頭村文化協会 伝統芸能も、村民堪能",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ETHZSSzlwM0E3UDlmUERiMlFkMlhXcWE1MXNsSm5mNjJSN2tmaXNQNEcxc2k2MWFNRldrcFNDZUw3UGI3MHVIMFlKZ3Y5MlpKU3ZyYlhodWlmR1d5YlE?oc=5",
+      "date": "2026-12-10",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "title": "コカ･コーラ、サンゴ礁生態系を破壊する赤土流出の防止や森林保全を推進 沖縄県国頭村と連携協定 水源涵養＋課題対応へと昇華",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83c1R5OXBTaDFUNk9xVWt3N0t3ZFljSC10NlJtUWxTdlNuend5SzNOdHQ3WjdiakRUcEhvV3Bhd196c2tmRHdla3I3RVY0QWhJMEQ4YXBHZGNTUTBHX25MZnRDZUxVQk5HUEdXag?oc=5",
+      "date": "2026-12-05",
+      "publisher": "食品新聞 WEB版",
+      "firstSeen": "2026-12-10"
+    },
     {
       "title": "28チームが熱戦 国頭老連A優勝 北部パークゴルフ大会",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KWnFrQkZXS3h4QVh1bWVWMkd2bGpuOWgyUkFNZV9nVU9nOV9rdkR0N0JyZjZ2ZGRMYWIzTGI0Si1aa09vSlMxbnF1djl3NlhPXzRtVE0zWXJqeS0xUGc?oc=5",
