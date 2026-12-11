@@ -9,8 +9,15 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-10T09:58:19.761Z",
+  "lastFetchedAt": "2026-12-11T11:10:46.212Z",
   "items": [
+    {
+      "title": "やんばるの豊かな水資源を未来へ 国頭村とコカ・コーラが連携協定 森林保全や赤土流出対策",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTJuYmlGSzVkTHhuVWZLTW56ajllaXVKX3VXQzF1bThmTGRaeERHcWxORUVOcGlXZVJaSGEycXoxZVFaS0ZKS1Y5eWNGUGllRkNlUHk2UGhfb0E2elE?oc=5",
+      "date": "2026-12-11",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-11"
+    },
     {
       "title": "１２団体が多彩な演目披露 国頭村文化協会 伝統芸能も、村民堪能",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ETHZSSzlwM0E3UDlmUERiMlFkMlhXcWE1MXNsSm5mNjJSN2tmaXNQNEcxc2k2MWFNRldrcFNDZUw3UGI3MHVIMFlKZ3Y5MlpKU3ZyYlhodWlmR1d5YlE?oc=5",
