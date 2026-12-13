@@ -9,8 +9,50 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-11T11:10:46.212Z",
+  "lastFetchedAt": "2026-12-13T09:17:56.793Z",
   "items": [
+    {
+      "title": "辺土名大通りまつり盛大に 歩行者天国、多彩な舞台 沖縄・国頭",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Zc1loMFRzTFByT2d1Nk5vR0ZUWDlpTE9PX3ZZVWFyWFdVMlI0SDR4UE1VbV81eUszYXA4M1BiQkdWUVFLZllZYnlFUmwxeVVYOTFTZUZuR3l1c1R4RXc?oc=5",
+      "date": "2026-12-13",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "title": "ネイチャーガイドとまわる深い森と青い海 沖縄やんばる1泊2日",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PZDFGdVNRcFQ2S1h6dTA3bzgwNVpqVkFMdlI4NlYySjRuRnZJeHJwOXdwU25ZNk9neHc4UWJhSU40SDhZSVh6al9SYWlJM3pBaDJWY1dVNDFXLVM5NlZ3UkRYMlZsSzlDWHJV?oc=5",
+      "date": "2026-12-13",
+      "publisher": "日本航空",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "title": "水道水の濁りで12月分の料金を免除 国頭村、西海岸の大川山浄水場系等の一部で 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tMjVPT2M2cW9VNHRpRTJ5dUVfckF4R0Nqd0hlV1Z2c2l6M3hxWHBsejdJODhuM18xTlplWHl1Vm0xVURRRGJFTG5SMTRLV1lDaXRNcWNERzRKaVROX2FkMDZqQkMwc0ZhYnhPblI4a1BlQjk4TjFiWVE0clRaMzQ?oc=5",
+      "date": "2026-12-08",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "title": "コカ・コーラ2社と国頭村が水資源の保全で協定 やんばるの森林保全や赤土流出",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZFlnNi0wZDI5TXRVWHV5NlhUYVlhbVpJWFlWU1U0TXlPamRVNFg5NzNQZU44VUNhRG14M2FydXRTa290NDRIbW9HcTJmLUdqVnM4eG54akNUUQ?oc=5",
+      "date": "2026-12-05",
+      "publisher": "QAB 琉球朝日放送",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "title": "鏡地区の創立100周年祝う 国頭 式典で功労者を表彰 踊りや演奏で盛り上げ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhbjRiRHB0TzB0dm5xUTJGR2E2bXFYZGIzRDFXNUdrOXowdzJoVmJGb0Z1cDM4WFB2ZEQ3dkVibnktSG84Y05rVmlVcmVoanpURmFqY2JfNmdGaGxSX2c?oc=5",
+      "date": "2026-12-12",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "title": "鏡地創立100年「誇りに」 区民ら250人、歌や踊りで節目祝う 沖縄・国頭",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFZUVQMDVab09KOXlidmdKTnNBZGdsd2YwOC00M0tTZ2plUjVZdFFNUFFwbmVuRHVJeDNmcm81YUg0TlJCcU1WSTBLVGpsS1g2RlVhdHcySnlLZHhNOGc?oc=5",
+      "date": "2026-12-12",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-13"
+    },
     {
       "title": "やんばるの豊かな水資源を未来へ 国頭村とコカ・コーラが連携協定 森林保全や赤土流出対策",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTJuYmlGSzVkTHhuVWZLTW56ajllaXVKX3VXQzF1bThmTGRaeERHcWxORUVOcGlXZVJaSGEycXoxZVFaS0ZKS1Y5eWNGUGllRkNlUHk2UGhfb0E2elE?oc=5",
