@@ -9,8 +9,22 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-14T09:42:47.487Z",
+  "lastFetchedAt": "2026-12-15T15:45:27.414Z",
   "items": [
+    {
+      "title": "沖縄 国頭村 推定樹齢200年余のガジュマルの下で音楽祭",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SY1Izd1hvRTRuU2JPdXlSS2tuaWVOQ25GZXJ3cUk5ZlhiWEx1SElMWVMweVAzOTl2dDBYdDlBYXdIclhwdndvRE1sNVo1dDFMRVItNmNZeFVqTjhsbXRj?oc=5",
+      "date": "2026-12-15",
+      "publisher": "NHKニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "【地方創生×DX】株式会社LULL、沖縄県国頭村の地域活性化起業人に副業型メンバーが参画。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mcW5ORXd5WmxPTEpPV2Q0MXVGYmN1MG41QkpkUzZwLTc3UnpIbE1FUXdPYWZjN3NQc1BvMmRWXzV4ZGQtSF9Gc3BwQUkzWm8wYnoyZWVSZzlab0U5TlE?oc=5",
+      "date": "2026-09-29",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
     {
       "title": "辺土名大通りまつり盛大に 歩行者天国、多彩な舞台 沖縄・国頭",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Zc1loMFRzTFByT2d1Nk5vR0ZUWDlpTE9PX3ZZVWFyWFdVMlI0SDR4UE1VbV81eUszYXA4M1BiQkdWUVFLZllZYnlFUmwxeVVYOTFTZUZuR3l1c1R4RXc?oc=5",

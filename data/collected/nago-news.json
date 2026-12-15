@@ -9,8 +9,386 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-14T09:42:47.487Z",
+  "lastFetchedAt": "2026-12-15T15:45:27.414Z",
   "items": [
+    {
+      "title": "名護の複合施設「あけみおてらす」に飲食物販群 「A&W」や「ローズガーデン」",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUFRURWJGTF9BWi1XVzFGWEJtNVQ3eHY2Wnd5N0lwRnFvekppSkFSaGhjaXdmQTg4bnQ5cm5QNkFIWmxFY0xqYWFIOFBkaFZHQlE?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "複合施設「あけみおてらす」にオープンした「ルーラーズ タコライス名護店」店内",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieWZSa1AwR3Itbzh6aXVrZFJ5OXlVdmpReHgtY05oRjdiOWU5MldHS0VBaDFfU0NqWmVTVmN0bkFIWW1pTmlXRzQ5NkpIeG45OWY4ZjFB?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YOExPWTdxXzJJTHVfd19YSXJqaVdkMURJbk56aE5HbldQWE5TOFJ5eU1KOTFhQjNVRzJmdnhiR3N6S0FBakhQblpsNG0zajJ2WEwwbUJsUEZKWEpKaUIwQk9PUHg2LU1zZ3lBM2VDOFEyZVd4THhVY0I0MGpqSEU?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市への米軍再編交付金、新制度で継続へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHNZc1ZFSTE3VXBGbkxhTU5QYzdrR083NWxsM0hWdUNQT0xaMDZPaW9Zd0FXNm1jSkNQS1BNQ2tRZWxxQnlnYnkxQUxrbDE0amRpeFI4cl9ka2ZwWUE?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkUnNfUTAtbXVTSG5hTmVfZEJMU0NBV3BOX2pUMkdEbTV0THlDUlZ1QlVPZG9GNWlFWHh3NkNaS1RQakgybk5CQXgtVTFINWxkdTZUQVptM3h1TXlW?oc=5",
+      "date": "2026-12-15",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "困窮家庭の生徒に就労支援 名護市 仕事探しから就職後の生活も 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RY3RhdlBjQzYyZVFCeUlVUXFGUzJDVEt4d2pZYkg5MkViOFZ0eFF4cmdSRG56VFk0aklIbUJFNExtclRlbktxZ1F3Tkw5QkNuZnhiTlY3VFNfaS1rNWt4YUdkc1BSQlF5bVd6VFNScGo0aFhfX3I1YWZpZmtoaTA?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43c0FQZ3lJaTdMb2JEQ1hyMDVfbmplV3JMU3c4Nk5zTlhSeHF0VlRjTld4cFBOSmFEMTZROUZFTDY0MnlGU2xRTXNjZEdLT2g4cGRjUWlBUGNHOG9mcXc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "オスプレイが名護の海岸で大破した事故から10年 古謝知事は安全対策の徹底を政府に求める",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02WGxMQmRTUW04b2x4RHVCWmluekh0RURBNDlGRnBGeE1fSkUyRllCUVJPdTBaTWZlWFVlcVQ2RC1jQk4tTjZQRTZhVXh4bDVhY251bzhtalhEZw?oc=5",
+      "date": "2026-12-13",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護「かっぽう山吹」に常連ら別れ 58年の歴史に幕 夫妻にエール送る",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UVVJmblQtNlZZdXBMYVJTNHY5eEVYNDdaOHdsMFBEVklNTFZuLTZ2cDlCNGRVaTkzVEZES0VxT0NidkZLekg2aDZDckZmck03ZG1NbFdpWmZBYkR2Z2c?oc=5",
+      "date": "2026-12-15",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "春と勘違い？ ヒスイカズラが冬に再び開花 今年3月に続き2度咲く 沖縄・名護市",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IUldGTkpLWl9rNWJPY1BMUkNwRlE2MFpMN2FFSEI0b0s5dE5hUmZPbDY0SlZJNzUxbFNrVWV4eHhkazMtMUZPam9Obw?oc=5",
+      "date": "2026-12-15",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市への米軍再編交付金、新制度で継続へ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TTFVrbzdfeE80aGJ3WFJPbE50aUJmQTdoYVZpa2FDV3phVlhuRTFRMUFGVEZxTy1fVExzYzNMTVFiZk1mdGR3Q2xMZlRpYTVua0tIWTNoMTZEQlNGSm0ydHdpdHNfN0FTSTdUQQ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "カナロコ",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NVWNmUXFRaUlXaWQwYzIwM1plR0JWZXY4bkYtYTMzMGZLbVJsXzV3NlRPMy1oUFBJal9fbUFhdlktNVlKUlNURUFfNERiZXVD?oc=5",
+      "date": "2026-12-15",
+      "publisher": "日本海新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "【動画と内部写真あり】A&Wなど6店出店 名護21世紀の森公園「あけみおてらす」森の棟オープン",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZjB3TkY1d004aE96enk1aDk5UzlSZFViNVFzeGs3aUhBeERaZEVkeno1TVVqZHpxMXpaSEcxM3c3TW9nanhUeE9vNUJHN05RZmd5bGdURGdXMjZkVUh6Vi1ubjRzYnR4NUFLdVhqX3NkdDhJa3JMZg?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "春と勘違い？ ヒスイカズラが冬に再び開花 今年3月に続き2度咲く 沖縄・名護市",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVG5tWDBnUGZZUUFZSFNqYndBRVAza1h1QWFPOTRvV0pwUG9zS2xQM2syX1l6UDN5UnRkMTg5dExsczA5OUplcm1aZWQ4Z2kyV0V4dV9yNjQwOGtyaU1JbXAzUW1lZnYxb0RUcGZab1pTd0JpMEFxQmJVRE9wS2JqeVRka1B4c1lwc2tQWmRoSzNIei0xdFHSAYgBQVVfeXFMTU02dHZsZkdMeWdGczE0NnB1cnY3eWtDazlpaDg2U29qQml2NFJJT2lCb0RCM25XaXdNcThaYzhGdHhvQy1JaHhQY091akFkTGp2aHZMZ0E5NWt3UzM3LTBjMkxuQU9ydVc2eXBDSmxCNmFDN0hRMnBBYXJqUWt5bkVTLUFRNmVobw?oc=5",
+      "date": "2026-12-15",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市東海岸の航空機などの騒音、10年前の2倍超に 2025年度、5地点で増加 最高は安部で2.7倍",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zS0lCSTZoQ2lmNGRSd2wtRm0tTVpLVzM1ZVlSLXA2SEJSY1dmRk1oeFVkeVpDNXZUNkJTTGRKUFphN2xGTlZ4UlFIWUREdlVJYjE1anlKUWwzNkNxV2c?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市への米軍再編交付金、新制度で継続へ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WQzlERDJ6NFFkQld6YnBLcjFRWFB5TU44eHJudFBoOFNUcV8wWS1NZG1uekpuYzFpXzZFMERHQVJKSzJuYUhwNFJYVE1LbVB1NV95dzgtek5fVlRxZnBrWXZiZ2p5dDM3WHRlaXc2Y3U?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Excite エキサイト",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市安部の住民「国へ懸念伝えてほしい」 オスプレイ墜落から10年、記憶の風化に危機感",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LRkd4dDlPQ1hlbFZ5Z2ZyakN6R0FtdTRpd2RwaWxtRzFrb3dnRFc1Q3RNLW52eGlhRTA2SHlyYWE5QzNxWG93REhBZGo4cklGQXZTd1lTdkFvMDVuQWc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市安部オスプレイ墜落事故から10年 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFQzbUJHTEx3eUgwU1VHY25TUHdEVWFLRzd1cDhDNGJjNTJ3bVFXSE5MdjdoQmpvTC1TQXh3ZDY1M053MXRteFdqcVM2QWtZQmU5RVRqWjJQM3AwMjc5WnFlVy1KbnEwT2ZXU2w0MUxNRUlZbWVlZXVvTWZGNlJfMzREWC1NbG1UN1VLeUVB?oc=5",
+      "date": "2026-12-14",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護の高校生・喜納克心さんが初個展 「感情のまま」描く32点（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOFR3Nks5M3F5b3R5b3VmV3dTN1R1MjJVVktjZi1aXzJYbkF2UVRkQktHeVh6OW43QkpCMzV6RExDVE42dXhUbW5zS3d3NFljUFlZSjAzTmF0ZVhyTWNoekJrV1JtTmFQNUxDNVpIMWx2RElBcmI0bXNGYVY5Z1U?oc=5",
+      "date": "2026-12-14",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "【速報】名護市への米軍再編交付金、新制度で継続へ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Hcmh6SGM3cjdDRzAwTHR5YXV4R2kyMFBXNGtueWVKUmJWR3BNZUlLUWZ2cVJBTlkwWllsNE9YdFhmWVI5ak1KVkpKdw?oc=5",
+      "date": "2026-12-15",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "複合施設「あけみおてらす」にオープンした「ローズガーデン名護店」店内",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zaURnbzBrNmdyV2VvVE5DNTRJWk5NOExkWmRPUDlNMmFfaFpaZkwySm9SNDg0Vkw0SDVrSFlLQ3FvcDhTQXl5eFFiakhnQllfWTF4ZS1n?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "春と勘違い？ ヒスイカズラが冬に再び開花 今年3月に続き2度咲く 沖縄・名護市（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMlBvWG5KaVJGYjZscmtFN25INDRJdDU2T0tVOFh2aG1sWFl1Q0ljOXFTXzROR2VIb2VURVVtc1kyTGRsU2hfZFZ3WmdCclFjeHVDQkk2NDFYUGE0bk1qRzJDeW05QVhJSElNREZSTFhLWjlGWlhuZDVIbllnSDA?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "【動画と内部写真あり】A&Wなど6店出店 名護21世紀の森公園「あけみおてらす」森の棟オープン",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HanZaWGVHZmRfem8yd1NTUlBQM3FJSGliZ29WaV9UMmNxeTNlOWlxUnJhblczNHBaWTFITnRDc0JnMnE3NWdyN1ZwRjZLVXdrbWljU3YtNnRCSEdYRHc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PYTZ0VDNDRnFrTDhxQnctYmdQRUFGS1lEZmNJbmxqWGhRejJ0YV9RTVhRYjYtZzF6SUtOSkFTVDBlTUtjbk5MX0tsV0RqLU0zOGN4R1lCYUVnS2Zsc0NLTFlqdkd4ZjAtZ280?oc=5",
+      "date": "2026-12-15",
+      "publisher": "信濃毎日新聞デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Wm4tYmdCUE8zX0xHMnV6WS1hdWEtMWZaZjI0elZIUTBnUmdvYTJnLWVoTUxDNnNNTDZmTllKWnEwX3hyazRXRVJMdzJST2hoWnJjX0g2LWg4VlFNQjlBNWl3RWY2aEJNUnc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "南日本新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2WGFnWjhKbWNRRU5aUXpzM2doRmstZmppWXRqTTdXMnQ3N1ZTT1BqVGpOX0Etbmw2Q092YTdWNlBWUHZ4cGwxaTVlVVBZVDVTQkpGczJlaGxESHdrbG1Z?oc=5",
+      "date": "2026-12-15",
+      "publisher": "ライブドアニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市への米軍再編交付金、新制度で継続へ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZGpCcGowdnBFbFlpYjlsQnJ0em5iVmp4NXB4QW0zcXl0ejl5dFZjdFJSMmxkZEFDTVRwQVpIajJpbE0xSjB2aVZBWW11cHZKLWNJNVJLc3V1bVZsTmNZ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "ライブドアニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "困窮家庭の生徒に就労支援 名護市 仕事探しから就職後の生活も 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRDNRVVh2YW9yRC1JT01hV2NoZUMwSkFUcWxlZkhmWnF5X3hCNGgwOXdpbk4tWGk3MEdrZk43UnRnVkp6TGM1X0QxeFVJTTV0eUVZV292RHE1cnVHOW1Ccg?oc=5",
+      "date": "2026-12-15",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "困窮家庭の生徒に就労支援 名護市 仕事探しから就職後の生活も 沖縄 (琉球新報)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnZiNlBKTlNxU0UtOUFqZ0twbUg0VGRkVFdUNlMwU0dsRTZxZXBiQmZwM1daaF9MQ3FBLWFLSEJJbG9TNmxjN242UmVvdjh6VlFjSGRsbnlsX2s2NGRkc01uNnlTTXpxS0ZXeWUyOEVRdGFPSHlraDRlQWRGSXNNRmRvN2pTYmlkaHZwQUh3?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "困窮家庭の生徒に就労支援 名護市 仕事探しから就職後の生活も 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uaXVKMjY3N2JYVFAtRFZUSkUyMklrSFVPbmNmR0h2RzYzUG9aR2JkNkdqd3dFclY3SGNEWWsyd0hFaGtiME5ZTUtzTQ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "複合施設「あけみおてらす」にオープンした「A＆W名護21世紀の森公園店」",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UYmlkcnJlRFlCbUhaaGl0V0pkVTU2N1hnbWFZSlQ5eG1fMm5YRjlIZGhVODZBY2l5VWNIem9fa3h4MGswemdkT3M2OTJMYVRTdS1CazBB?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護市安部オスプレイ墜落事故から１０年 – Quebee キュエビー",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMFFzdVMxTE5aUUZBNkZESHFzeFNrR1FIcmx5ajJ6UXp2RmtDeGZmbGxDR3JDR0J5em11XzgzeUpSV19xSEtDeXZpdDFteTBzUlIzTTlhVVNLQUFoZnZJdDN3?oc=5",
+      "date": "2026-12-14",
+      "publisher": "QAB 琉球朝日放送",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "春と勘違い？ ヒスイカズラが冬に再び開花 今年3月に続き2度咲く 沖縄・名護市",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZm9LaTF6dkNjalFCa0pMQjE3bmNrSFBkbS1lWWZVRFFMclNHZzg0eFNGUFM3MUxEWE9XNEoxdHRZSE1ZcjlkdVpWYUx4NC03R3dsbk9lY3dFdkRYT1E?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "春と勘違い？ ヒスイカズラが冬に再び開花 今年3月に続き2度咲く 沖縄・名護市 (沖縄タイムス)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0dLWWl0RUdZZE41bHdVUUJpWVNRTXFpZkVhdGNHNDdqODc1TERSZWN0dzlmclJIWVNhZjdIaE9wUE1VaXhRdUQyMEtndGFMMGFzLUlid1RaVldET0NLSjVHSWczZ19wd05sUjBHS1ZkUE9TQm1pUk5mUm82SERsZV9uTEEwNFV1T3poZTd3?oc=5",
+      "date": "2026-12-15",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う (2026年12月15日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84R1diWnRqbWZza2EwTWxxbUFtdXNXRklYY3FNbTJibzYwdmdBa3lIN2pxZzdlN3R6bWtNYVhBUXI4NDVkcE5PcHl6WHJWcE1oRTFlbFhnUTNDQUp6NEE?oc=5",
+      "date": "2026-12-15",
+      "publisher": "ライブドアニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "全国高校駅伝 つなぐ力走 男子エナジックは初、女子名護は6年ぶり 20日京都開催に照準",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1laHhSWjNEdUoyU0xBV1FiSTBZdXp4eE5rcG4ySS1QYUEwSnIyUnZ3b1FpbW42Mk5LRHlNWFYzNmNXd3pVOHJxbk5xOGFpRHhCQTNRRkUtdWQ4NXRldnc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "5万円おせち、限定20個 リッツ・カールトン沖縄が初販売 三段重のメニューは？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPVXhCOGJSUDZrZFhpQXBUNTh0a2lZMGh5cGtLbkpKNVlnczJ0bmxiVThZWldxX0tEam12SjZwMHZocGNFdVFWbWZWVzFHWkVEMGN2cmxLMURoYTd5NWc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "トキエア、民事再生法の適用申請",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTWoybUluVDlmVTFUMFctajhEN2xaV0pjUEppcEZFNTkteUhzSUlIcGU3clZGVE9jYXh1Y0tMTEZOM2swV2lhTUdsRjBlYnNMMW5jLQ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "年間最優秀選手に桑木志帆",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0YllOUWdSbUpGZHJOS3pSZEFNZm9pZGd0eXlaU0tLQ2xUYi01TlVycmFlcWlKVXZlaTljZjFva3YzSFBac2lCcGh2YVFMVjA0NE1ycQ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "人口減やＡＩ進展に対応",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TUmNCVWFXM1V6aXBIUmxfT0t5dkxpaVNpcmRhS2JtcmlQcFplVDl5MENyMWdtNEc1dFpSQnVLMk9xazZsSnV4OHFVRk1sOUZPYkFDdA?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護の高校生・喜納克心さんが初個展 「感情のまま」描く32点",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wVGt0OUxDd2tDWUo1Y2ZCSmhjVjdKSm1MdFZtb1puV2EyNXIxanVNX2NCRVhCeGxBMzlhZUZ3UF9HQ3IyMG1uZHB1LXlRV0lBTmc?oc=5",
+      "date": "2026-12-14",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "安部の墜落事故 写真展で伝える 地区会館18日まで",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjSG1LOUxBaVRoWE5QV2V1SUlDUjlLVkNId0ljTFFNXzlzYkxYb2ZIV0V1eWgzRXdJUUpTNmt6bmh0WjZadVNDcFpla0k5Tk8tdEdFa2pLUW5aRGFYLXc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "安部公民館で写真展 名護、オスプレイ墜落１０年",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ia0kwU3MyTTlXeTBsRWFfM2R4cFJ3TU84UmxKR1VGN0NIX01JR21pOThfdXUxejJSRlUyNzBnYndMak9wc01TRzIyY1RCTmNwZ2ZMWTB0ZUhmWldJc3Bzdw?oc=5",
+      "date": "2026-12-15",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "辺野古の新基地建設 軟弱地盤改良工事、大浦湾で半年ぶり再開 埋め立て土量8年で18.8%",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fbFp6cHFLbDRTYTlBWXFrajVVNXNRN1U1clJRMkVuaDQ5dXltNF9YVFh2RGVIUFoycS1wT2JKRzBHZUphd1V2VFYwR29DQTRnb1NlX2dIZURYUV9wc1E?oc=5",
+      "date": "2026-12-15",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "同志社国際高が独自の事故調査結果「公表できない」 沖縄・辺野古沖の船転覆で生徒ら２人死亡 保護者説明会が紛糾",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oUnFiMTBVWGh5cVE5YXlHb1dLOFlqZTYwMzQxODVuNkR0SXlkZmYwcHF4UzBpVFlONk5oQmQ0LWdOX3hhd0poeHdGa25sYWphMVR3dnhrU2tONnQ4S1c5SG5aNjF0SGFBZHFmYkdXUzBocDJLdmVfNllGdE1ka0U?oc=5",
+      "date": "2026-12-14",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "夕食会に臨むＧ２０首脳ら",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42bUpiUk9BWEFQbzJJT1RHamlDSFdMakRnVlU0SlZoQmJCdmgwbEFPWW1sWTlITHpmeXpPVzFyQ0Vtb2VYZXY3MVEyUklJQnZua3ZzSA?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "「二見カラシナ」でおにぎり 名護 緑風学園９年生が調理実習",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HdkJqUEdKd0llaWh6RTZEbmhmQ0QxUkZfb055V0xOUjJURHVWLXpBQ1FyWTk3R1FpemJyVGVFQXlDZmxjV3F2WEI4cTNsTHE3a1RoZDJHV0J4Y1VvVXc?oc=5",
+      "date": "2026-12-15",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "名護高3年の喜納克心さん",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZy1CTDJrU0dFRGMxb2t2TUNFVWpzcUFfQVNkNHRBZW0yczBJOXVoSERBSzJpODVUOWRoWUpCeERGZTlENE9MWWdYS0JpbkNxYzBicEJ3?oc=5",
+      "date": "2026-12-14",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "ユーロ新紙幣、デザイン決定",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xcjZJc0RZWlc1TFZNWWJWRm81YmFIRWpnbDV2NHJJa1Y2djI3dm92NzhxMUJweFhHazhBbmRTdHR6NWF2Q2x6eHRmdkY4bF8tVjNTNQ?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "戦闘機開発の推進確認 日英首脳",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lR05sRHJjSm1mbTREdWQyUEZpNFgyanFvTkpqLUNiWW9mUWhsUWFQTTFOWjFLaFU5VmcyOFByLWxvcUxya3JoU1pOQi16Q2VGSS1ZaA?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "ラオニ・メトゥキチレさん死去",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSdk1VUEdHaGVGTVMxWWVTcjRWN21ZdDRZVTEweG9fMUgzR2NQX2hRUUhoZzU4ZWQ5RWdSaHY5VmdVRVBHRFVlN3pKazBNWkJUbGZQMg?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "高市首相、習主席と握手",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xd2o4X1JEMDF1MmtJeVZuUmZoVGtBLVRaMVNNQmFfNWhhSllRNy1adDI2UG5YeFlKR3ZjNlFDZVE3R2NJN2FLWTJsUjV5SWc5TUdYXw?oc=5",
+      "date": "2026-12-15",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "オスプレイが名護の海岸で大破した事故から10年 古謝知事は安全対策の徹底を政府に求める",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01ZDdWMDRIbTMxVXEza0s1b1pOU2w5OW5IS2wtMkNwUXhGSW44VmZJRUFpRkVFeTQ3LTRFNnQ3N0xhbG5zNFZIelQ5QWxpSXU5NnNaLTZvWQ?oc=5",
+      "date": "2026-12-13",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "【深掘り】払拭されぬ不安 オスプレイ安部墜落10年 知事は容認に転換 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0b2h5MmlOOFdlRE9xOU82dkwtREF1M1hfSEhlSTZESXo2VnZIVVBPd01mTjI2QlRiaXV4aVRDSFk5U3d1MjRxVHJmUEQ4MDdMYzlfdnNwcVV0V3FUMGVRag?oc=5",
+      "date": "2026-12-13",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-16"
+    },
     {
       "title": "国内のウチナーンチュに焦点 名桜大で20日講演会 名護・沖縄（琉球新報）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40NlhPUGt6dlI4RjNIX2dMSWt5R2syRFlMT242VXJGQ1FRcnJnNUpMc2FfeklOXzBhZ3VjTVhCU09jM1k2LUs2Y0ZDckloNmZhZFJfS0dQSGRrWXAyWDlGZXBQdmlzc1BiNVNCTXhFR0p2SHZ2WlpmYWh6WUxOY0E?oc=5",
