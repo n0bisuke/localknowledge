@@ -9,8 +9,14 @@
   },
   "method": "feed",
   "feedUrl": "http://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-12-15T15:45:27.414Z",
+  "lastFetchedAt": "2026-12-16T09:38:02.379Z",
   "items": [
+    {
+      "title": "3代目ヤンバルクイナの名前を大募集します！",
+      "url": "http://www.vill.kunigami.okinawa.jp/k_soumu/3%e4%bb%a3%e7%9b%ae%e3%83%a4%e3%83%b3%e3%83%90%e3%83%ab%e3%82%af%e3%82%a4%e3%83%8a%e3%81%ae%e5%90%8d%e5%89%8d%e3%82%92%e5%a4%a7%e5%8b%9f%e9%9b%86%e3%81%97%e3%81%be%e3%81%99%ef%bc%81/",
+      "date": "2026-12-08",
+      "firstSeen": "2026-12-16"
+    },
     {
       "title": "北部地域観光DMP構築に関する「観光に関するやんばる住民アンケート」への協力について",
       "url": "http://www.vill.kunigami.okinawa.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/%e5%8c%97%e9%83%a8%e5%9c%b0%e5%9f%9f%e8%a6%b3%e5%85%89dmp%e6%a7%8b%e7%af%89%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%80%8c%e8%a6%b3%e5%85%89%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%82%84%e3%82%93/",

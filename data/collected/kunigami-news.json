@@ -9,8 +9,29 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-15T15:45:27.414Z",
+  "lastFetchedAt": "2026-12-16T09:38:02.379Z",
   "items": [
+    {
+      "title": "「沖縄の水がめ」を守る コカ・コーラ、森林保全に加え赤土流出対策も支援",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84RDhvRkthRXlfeFZ0cHdITHlmcGNsZHpNZGtlNTlVZC0tX3lWaHZndmY0ek1lUnVxN1piQUs2TkNvbVE?oc=5",
+      "date": "2026-12-16",
+      "publisher": "食品産業新聞社ニュースWEB",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "［おきなわNIE］児童 新聞で地域学習 国頭奥間小で実践フォーラム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByOExnZWZmUTlBYkQtZV92V3FSMWZiMk5pOEloeGV5OVJSVkRuNFoweGt0UnVNSURvMGltZktEaXpUcVItVVZqY2Q1ZjhsRDkwTklYamFiVzVBM3JsMXc?oc=5",
+      "date": "2026-12-16",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "沖縄・国頭村で公共ライドシェア実証実験、AIアプリで配車…みつばモビリティ 1枚目の写真・画像",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFNkWTZfUENYUi1Rd2NZTlo5bXU2dEgwTWFWNFc5Vk9MSzdmdDFnVjRxSEx6NHlwcW1JcklSUHBSV21VY2tQaTJHZWdPaEZPSERtRXk4Q2ZwLUx0emQ4LUQwTElQZzJGWTdVcERWbkZYeW9LQXRGOVRvVHZ4ZjAxVnU1c3ZCdXlHUTh3VzhXaw?oc=5",
+      "date": "2026-11-20",
+      "publisher": "レスポンス（Response.jp）",
+      "firstSeen": "2026-12-16"
+    },
     {
       "title": "沖縄 国頭村 推定樹齢200年余のガジュマルの下で音楽祭",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SY1Izd1hvRTRuU2JPdXlSS2tuaWVOQ25GZXJ3cUk5ZlhiWEx1SElMWVMweVAzOTl2dDBYdDlBYXdIclhwdndvRE1sNVo1dDFMRVItNmNZeFVqTjhsbXRj?oc=5",
