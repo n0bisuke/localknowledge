@@ -9,8 +9,29 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-16T09:38:02.379Z",
+  "lastFetchedAt": "2026-12-17T01:56:03.062Z",
   "items": [
+    {
+      "title": "奥地区公民館が完成 国頭村 ホールにステージ、活動拠点",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2RTI3QkdnSTJkY1hKVGFnWE5zazJGaTAweGxGT1Q4U0tQYWppNVoxM0pZR0I3VWVVWFZ6dG84dzBtdXdnVnNkWnQ3NHFKMk9GZzktcXpvbG55QkVJYXc?oc=5",
+      "date": "2026-12-17",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "新聞活用の実践学ぶ 奥間小でNIEフォーラム 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ydHUySkNTV2FrSEtsWkxFZUNQeVFDdGw3Q1o4d0NHcVlNWjJlQUJMQ0lLeGYtQzZCc3ZCOWRzby12cmk4SGVBRTNkNlJNSVVXZUUtR1JZN05ER2pkc01PUWpB?oc=5",
+      "date": "2026-12-16",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwNndqLTA4bktJUHdQTjNhUnlrT2xEbnF1azFNekE0X2ZQR283VnljQ1h2RExrQjlTZ090Mmx5S2Fna3k2RVJYZm9qaEcyM243MTk0bUhha3VzU3dyTmJRVWpTZXJYNDZhVDFyd3FZcFBuMWZQNno4ajhB?oc=5",
+      "date": "2026-12-01",
+      "publisher": "イザ！",
+      "firstSeen": "2026-12-17"
+    },
     {
       "title": "「沖縄の水がめ」を守る コカ・コーラ、森林保全に加え赤土流出対策も支援",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84RDhvRkthRXlfeFZ0cHdITHlmcGNsZHpNZGtlNTlVZC0tX3lWaHZndmY0ek1lUnVxN1piQUs2TkNvbVE?oc=5",
