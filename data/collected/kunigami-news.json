@@ -9,8 +9,29 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-18T01:00:34.287Z",
+  "lastFetchedAt": "2026-12-19T00:54:18.481Z",
   "items": [
+    {
+      "title": "沖縄・国頭村とともに進める水資源保全 コカ·コーラの新たな取り組み",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PbWRQbHN6eVB2OVhBMG1taWVGdUgyenhsWldkM0JaUDRjZmtCNmRMZ2hjSjVBbXBWRDRlSElPdjRkOTFWdG9rYQ?oc=5",
+      "date": "2026-12-18",
+      "publisher": "オルタナ",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "title": "日本コカ･コーラ、沖縄コカ･コーラボトリングは沖縄県国頭村と水資源保全に関する連携協定を締結｜環境｜日本コカ･コーラ株式会社",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1BUTVJKMExzcXlKeFV0RldkYi02MHdENEV0QVlOcEdEckZiWGZtWlkzYW1scXFmeFIzSW9xVFp3bGZCaU5PdFZ6eVpxTTE3SUNLNmtpVjZHTGs4NkpRUVMtSlZMdHhfaVpQQ0swalo2bUdPalpFVHd0WWpqOWlGMUx3VzRzYldLcWxETGJMTDRGaGpBSFE?oc=5",
+      "date": "2026-12-18",
+      "publisher": "Coca-Cola",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "title": "コカ・コーラシステム、沖縄県国頭村と水資源保全に関する連携協定を締結",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsSkNvV2RhUEF5bzdTVmtXMVZQTGlEUi12bDVCRUdtMm50YnVaU1pLNEh2U0VQcmZLNjBHR1NKcEpsNGhMMHRWVUxROUQ1WC1WTVFQdWFyOUxDbm1PTjJhbTBZRUxUaWNDR3FkeklaamZzQjBoNExtd01mcw?oc=5",
+      "date": "2026-12-01",
+      "publisher": "産経ニュース",
+      "firstSeen": "2026-12-19"
+    },
     {
       "title": "フォーク名曲 生演奏に感激国頭・辺戸 真嘉比フォークソング同好会がライブ メンバー両親の故郷で実現",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xUWN5d2d1MGUtbzNZd3dOOFlNdE0ySE1RdVlqQW5fd19wY0lQY09id2c0ZkxGS2dmVU1FbzV1cDhRc2g1MXpHMENyRzYyU1p1dGVObVJ0SlJuWHBFdWc?oc=5",

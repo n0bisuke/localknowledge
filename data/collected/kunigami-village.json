@@ -9,8 +9,20 @@
   },
   "method": "feed",
   "feedUrl": "http://www.vill.kunigami.okinawa.jp/feed/",
-  "lastFetchedAt": "2026-12-18T01:00:34.287Z",
+  "lastFetchedAt": "2026-12-19T00:54:18.481Z",
   "items": [
+    {
+      "title": "【通行止めのお知らせ】村道 宜名真辺戸線（一部区間）",
+      "url": "http://www.vill.kunigami.okinawa.jp/k_kensetu/%e3%80%90%e9%80%9a%e8%a1%8c%e6%ad%a2%e3%82%81%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e6%9d%91%e9%81%93%e3%80%80%e5%ae%9c%e5%90%8d%e7%9c%9f%e8%be%ba%e6%88%b8%e7%b7%9a%ef%bc%88%e4%b8%80/",
+      "date": "2026-12-18",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "title": "村立診療所年末年始の診療体制について",
+      "url": "http://www.vill.kunigami.okinawa.jp/k_hukusi/%e6%9d%91%e7%ab%8b%e8%a8%ba%e7%99%82%e6%89%80%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e8%a8%ba%e7%99%82%e4%bd%93%e5%88%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+      "date": "2026-12-18",
+      "firstSeen": "2026-12-19"
+    },
     {
       "title": "3代目ヤンバルクイナの名前を大募集します！",
       "url": "http://www.vill.kunigami.okinawa.jp/k_soumu/3%e4%bb%a3%e7%9b%ae%e3%83%a4%e3%83%b3%e3%83%90%e3%83%ab%e3%82%af%e3%82%a4%e3%83%8a%e3%81%ae%e5%90%8d%e5%89%8d%e3%82%92%e5%a4%a7%e5%8b%9f%e9%9b%86%e3%81%97%e3%81%be%e3%81%99%ef%bc%81/",
