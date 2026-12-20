@@ -9,8 +9,36 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-19T00:54:18.481Z",
+  "lastFetchedAt": "2026-12-20T00:04:02.156Z",
   "items": [
+    {
+      "title": "《茨城県境町》沖縄県国頭村・鳥取県岩美町と2町1村間で「危機事象発生時相互応援協定締結式」を執り行いました",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDkyV2dsZlp1cFF3VWF6SkJkUmVObXYwdzFneXVnUjl4YXBmeUk1M2RpTUxrZDZBcDNKcmZzVkxlV2xNekM1NTUzaHhNYnZVSjZtUjNPdzVHZ2VXdTFYcTROOFI5cFRQa2xaODRzY0pDTGtUOXllRUVQdXNyUjdXZmxPanl3clM4a2lwajF3?oc=5",
+      "date": "2026-12-19",
+      "publisher": "山陽新聞",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "奥港で船座礁 けが人はなし 国頭",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jZ0Zzbkk3QkFSeFlkR29sS2dNcG5VeTRsam45SG9nbmhnR19hYzBqMjc4bGtLdF91SjV1RFBnSk80bVdJMmpYekIyUmJOSWhpSDFKa3VTOVNOOENIZkpCMA?oc=5",
+      "date": "2026-12-20",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "「まん丸お尻」がチャームポイント 3代目クイナ名前募集中 1月9日まで 国頭クイナの森",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ETUpWRTNMUUVWWlZZMXRtc3dQZ2JsUm5oT3hvVUF0TXVzQmxubWpUcGZ5VFFMWnNaeUgwX3dna2lGdmNtLWVUUGZSMA?oc=5",
+      "date": "2026-12-19",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "「まん丸お尻」がチャームポイント 3代目クイナ名前募集中 1月9日まで 国頭クイナの森",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wXzBaTzl3ZFFBVkxQekRtYUpwQ3dwdWxGMWIyanJMYm96VmhHandGREZDdENobWRFX2xOTEpaUU1GU1lqalVkZmpzYVNtcnNkQXRuTzJfS29mN3YtTkd5dQ?oc=5",
+      "date": "2026-12-19",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-20"
+    },
     {
       "title": "沖縄・国頭村とともに進める水資源保全 コカ·コーラの新たな取り組み",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PbWRQbHN6eVB2OVhBMG1taWVGdUgyenhsWldkM0JaUDRjZmtCNmRMZ2hjSjVBbXBWRDRlSElPdjRkOTFWdG9rYQ?oc=5",

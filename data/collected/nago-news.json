@@ -9,8 +9,120 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-19T00:54:18.481Z",
+  "lastFetchedAt": "2026-12-20T00:04:02.156Z",
   "items": [
+    {
+      "title": "【レベル３大雨警報】沖縄県・名護市に発表 05:11時点",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02OW56OUhNYWl4eTB4WlNVTTNGVVFLa2QxYkJIQ3hKdVpSRktYckFGTVlVNEgwcG1iVmNiNHVSVjRXTFk3aUZBTWF1MVhtcllBdlM3WlZqVQ?oc=5",
+      "date": "2026-12-20",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【速報】沖縄本島中南部と北部に大雨警報 那覇、沖縄、名護など6市町にレベル3（20日午前6時半現在）（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORVNkTjlOTHU5VW1IMjZYbWw0bzRqR19jdFZjNWFQOTMtSzNnXy1ZQ0FpeU1zeW41aDJtdkdkQ1U5WFJZaU1INDd4WVdoMFNQNHZYb3ZMUXlWTmNYTTdncXVPUmV2NnBCOUtNQ2JmYWloOTgyak1pcExPV1ctUk0?oc=5",
+      "date": "2026-12-20",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【レベル３大雨警報】沖縄県・名護市に発表 05:11時点 (2026年12月20日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhMnBpM2hreG9qWElhNEZJUEFsTUM0eHBXSElXeGdXei0wR1ltVjZ0dUh0bTUzRlJSenphRE9uVllhZ1pra2x6eDhwYkNDZ016bTFFZUdVdXJWT2t4eXc?oc=5",
+      "date": "2026-12-20",
+      "publisher": "ライブドアニュース",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "カンヒザクラ 川沿いで開花 名護「うふまた」",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBN0NSNkt5YVZIanVUUExqeENQUVMtTDZDZC10eGtpcEI2RkwwM0x2MXVxX1E5cGZwYlFKNVQtZjVqZkJUUmtsdVFaTnJXTXZjRXI1RGRVQVB5TFZ0LWc?oc=5",
+      "date": "2026-12-20",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【レベル３大雨警報】沖縄県・名護市に発表 05:11時点",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdkU2cHo2MzJFNndoVFM2VnJqZ19KaGRpSlpiQTZPTDNCVjlIUUNNOXZicXJ5amFIRS02THNDMndMbGRwUEhzTEFmQ2dzYlpDeF85ZkZXOG9FSnlzaEhJVGdrUHFBaUZzZllGeWh3?oc=5",
+      "date": "2026-12-20",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【速報】沖縄本島中南部と北部に大雨警報 那覇、沖縄、名護など6市町にレベル3（20日午前6時半現在）",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42OG5SS29vWU9fZVdKRnduVTV6SnI5dVNKNnNxWHVqLU12N21admk1NGptVEpGZ0Y0dVhvbVNKYWJoQ19TWjJTdVNkTmZRa0FaSlROUU5UU2JHR2s?oc=5",
+      "date": "2026-12-20",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【レベル３大雨警報】沖縄県・名護市に発表 05:11時点",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaWjZUV25KamZfeXFqR29rNXpCekk1NTNZUXpra0pFQkZWWE9UOG9tM2g2UlVPaC1rOWJSbF8tckRRZkVRcVNtbjVfemdGaWFPamg1ZkgwSEtqOTJu?oc=5",
+      "date": "2026-12-20",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【レベル3大雨警報】沖縄県・名護市に発表 05:11時点（TBS NEWS DIG Powered by JNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rQnJEWUE4N2VFTUx0UXFRaXp6ck05aFZQdEV5NmZMS0hDZXd4Z1FqdmY4ejZXdEd6QVpYaWo4T05zT0tLam01anRMdjhMeWxMcjRvQ3hLVkxDc0xNa2dMOEdiUmNhbWRlWlF6Skx2cGxHVjdGcjMxWDZNQm0tMWs?oc=5",
+      "date": "2026-12-20",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "【速報】沖縄本島中南部と北部に大雨警報 那覇、沖縄、名護など6市町にレベル3（20日午前6時半現在）",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYbWNxYUM3Qzl1NzljYWpvU2ZnR194cVVfekFVMjVZNXlsbWtJNWpISnBNWmlIT040MW5jQjZWVTNzLU4za3ZKT21NQQ?oc=5",
+      "date": "2026-12-20",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "懐かしいフォーク満喫 名護でハミングバード演奏会",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44ODBCSDR4UTlVTkZrdE5iS2dtcGMyaDN1NnRkN3llQ3d5SkE0TlBFS0N3UG15MVp6cW4wUXBacFpFdEY5RHZHc0VMYVJxUUdiUGdVSkJoOEE1anY0Snc?oc=5",
+      "date": "2026-12-20",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "糸魚川大火から１０年",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11TnVfeldsTGJYeTJtTk45UVItY0xBazZ3UENlRlY1OTJWOHBWakdlZzZFTVY0cmdzVHloWFVQSzQzU0pkQ21rRGo2aHhxOXIwS1FyVQ?oc=5",
+      "date": "2026-12-19",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "辺野古移設、奄美石材搬入で沖縄県に届け出（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DZUdNNlRSQjMyYVJqbDI5Q1gtZl9FQUdfbUtUUHRlZFMzMGdYWDY1c1ZSWWY4NzY5RHRqR3RwVUhPeDFlSDFZQ0dITGpreHQ2N3BVcnotMlVFUlk0WmJXd3EzODg4ekY3SXJFTEwyRHQxSldUXzhydEx6Vi1pTEE?oc=5",
+      "date": "2026-12-18",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "エルサレム総大司教、ガザ訪問",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNOU1uSnVmd3FHZXFXb0FYaWMzNTN4Mm1rQTNPcFpCV3VnY0tJelVXSFpyTklpOW5LX3pVdHRiaXMyZWdacjlXNkNTc29oZWtQYjBXYw?oc=5",
+      "date": "2026-12-18",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "［訃報］宮里惠美子さん 県内高齢者",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTXBjU3ZFTERzeWQ2dFJ0Tk9xTjVFZTkwNEdJeGJtWEYycVBjUXBOY0lIQ0NrSkgyMWJRU0V1SG55VE1waGpBVWNvbUJqb2xYVndoM2JrYk02NXVQZkE?oc=5",
+      "date": "2026-12-19",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "定数削減法案、２１日審議入り調整",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UTVdJRmlQOWpMOWxQWURrSmpTOWN2ejRyMVZyQ1ZHZjdVOHV1MHI1ZHJuMzUxT1BEeTJjZGxLYlhxYmdXZEpYeDVFVHNtRHRXMjE0aA?oc=5",
+      "date": "2026-12-17",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "title": "偏在是正、高市首相・小池知事が合意",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwVjVlXzRvbEJYZjhfQ0hoYUpCamZ2bDVCbmU1aDZIS3NSOWpKb1hrSDJyQUdvM2RueEljbU1hNjBEbXh1SThPbHJIQXZvejVFQjZFVA?oc=5",
+      "date": "2026-12-17",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-20"
+    },
     {
       "title": "名護・21世紀の森公園に「ローズガーデン名護店」が2026年12月15日（火）グランドオープン",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52dVVQQjlNY2w1LUgxeS1KejRRZDA5NE5CQVlkLUEyR3RpSWNsNDNQbnUxR25Eb0tyalVXdUl0eER6b1RyT3AxNm5RZjhMbDI0eEtrVlg3ZzRRWDBwWHc?oc=5",
