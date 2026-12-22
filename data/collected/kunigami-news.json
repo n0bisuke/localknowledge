@@ -9,8 +9,50 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-21T00:45:35.757Z",
+  "lastFetchedAt": "2026-12-22T02:53:42.671Z",
   "items": [
+    {
+      "title": "【日本】コカ・コーラ、沖縄・国頭村と水源保全協定。赤土流出対策等を2030年まで4年間 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01cDFnbkFDVjhST2dRQXFwWmV5OG9pUVdQcFFCOGVkMG80TnBxUTMycWVDQTZmWS1qLWNEZzJhMXI2ZlBxZjlBSkpYTTNyWl82T0cyazFfWjlybndLWElQOG0xRnBzZ1YwdHJaVW4yS0fSAXZBVV95cUxQejFTRmpNRmp5RlI5b0Z1LXVUOXNsWEFIa0JJeXdXSV83YWozWnV1aDVxclh2S0pzc1lLSG5KY0ZwV0dGa2xuNjhjWE1xX3NlOGdnSEgzenB5c3JjaUJEMklDVFc3M0YwOVBJVDhQYW9XSG5IN0h3?oc=5",
+      "date": "2026-12-22",
+      "publisher": "Sustainable Japan",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "沖縄県国頭村安波のことば 夕のあいさつ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90bjA3T09vQjg3OEI2UklHdTZSRmZMYjlxT2lmN3kyZk1ucVByZ2p6NURRZDBKWmFvdGdaeXQ4YzdYR2xyZGdPU1VIWnJDeVlVVXQ1U3M4UGRwMGlXMW1PbGFXUG5HMUk2ZEtPZA?oc=5",
+      "date": "2026-12-21",
+      "publisher": "NHK",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "クラフトビールでまちおこし、江津の「波子モデル」が沖縄へ 国頭村が特産品づくり学ぶ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1QmRLT1hyNS1sdUJSZXNmWGM4V1pWVWsta3RqUndITXItZDZwWVVJNmh3WVU5RkhnT2hzWC02THEyMHhMZmZGTVhTNHVfVktrWldnN3VITjJEdw?oc=5",
+      "date": "2026-12-21",
+      "publisher": "中国新聞デジタル",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "EV2台とサクラを寄贈 国頭 イオン財団 「クイナの森」へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xTVJLMjJfZmJJMGlkNHZ6bTNPR1FlLWd4N0p2cVgwdVZYWnkzcXhBRm9WbVZFSkZvY2hWTFFDWEFST0o2Q2dQVFlmc05ndXlwMEdRbWc2ZEJrS3pOVHc?oc=5",
+      "date": "2026-12-22",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "クラフトビールでまちおこし、江津の「波子モデル」が沖縄へ 国頭村が特産品づくり学ぶ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WMmZaQVY5TFRlaWJod3pTQzZTMVZnZkd4dS1vTG44RXA0OUIxbm9NdnM0bFJoTW9ETnY4N0xzc3lBb3hoTno4cHNoVQ?oc=5",
+      "date": "2026-12-21",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "リュウキュウヤマガメなど「やんばる」の生き物たちの密猟防止へ 環境省などがパトロール強化 国頭村",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YcFBBaUdINnlXNnVUdG42NmRhXzM0c2g0MDFDSHFTVHdDU3JPbmFPbEJIbm9lQWRMWGk0YmppQV9wNGY0ejA3ZUJwUGVrTU1IdFd2TEtqNW5jU1JOdHhF?oc=5",
+      "date": "2026-12-08",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-22"
+    },
     {
       "title": "北風ビューッ 沖縄各地で今季最低気温 国頭村奥で14.2度、観測22地点中9地点で記録（沖縄タイムス）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lOXJuLXA3Zk1heElSbUpoWFBrblBhSUt5Wnc2N24tV3hLMWlQMktnSDZHUFY2TUdwS2dsd1pUWkNOV3drSTNyd1ZEWDcwYjllbHluVGxzODg5UFByWEQzVUlORlR6MGhvQVh3VVFqcEl2c2JHaTlMd2pnYlM0bVk?oc=5",

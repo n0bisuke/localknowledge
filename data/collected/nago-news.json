@@ -9,8 +9,141 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-21T00:45:35.757Z",
+  "lastFetchedAt": "2026-12-22T02:53:42.671Z",
   "items": [
+    {
+      "title": "国連、暫定総長にポラード次長",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HOTRqLVJhcVM5eVo2MXllRjFRMVJLX1ZlckJ5cHV4TXowODJra1BFMnJDTmlONmVxYTJpbGplQ0RuTl9oVmUtWkg3T2tfYnVoc2RPSg?oc=5",
+      "date": "2026-12-22",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "冷たい風が刺激？ 沖縄でサクラ咲く 名護市の「うふまた」川沿いで [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETlkxcGZwZmJiRWFLOW5PNUxpVHdzV1dMX2hCcVhPMEVYbmZjeHpKc0VpWl8wOEtlVC04Yy1RdXczRzV0RER3R1F0VGh3d0JhYTdmcTJKOG1OX0NvRjlPTTVMTVdEbGM?oc=5",
+      "date": "2026-12-21",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "ミニボウリングで熱戦 汀間Aが2連覇 名護 ミニデイ61チーム競う",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZUtEOG1iQWRtbll1UGhyb2puOVJZdlBOaEdmNkk4YXVPbmsxZHlxeXQwRXg0aXZsUUtIakFLLWxnMDlJaVY2RDFPdTNKamNXRm4xQlZqT2JORGlscWc?oc=5",
+      "date": "2026-12-22",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "スポーツでまちづくり 名護市、沖縄ＳＶと連携協定",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SkxTN250QzhlOHIwWDF1ZVk0WlVTMmFRLTNvSGwyTm45eS1iNzloWTJiZUZpMFVtNTlCS3cxd3FpX2JQNkdYSU5RQ1V2cFRPVjRUVUVCNUcwX3IyNWc?oc=5",
+      "date": "2026-12-22",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "名護・21世紀の森公園内「あけみおてらす」に「森の棟」完成",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXVGVfZnNKLXpWMEs1N25TMUFfb21Sbi1wc3IwVVNWSC1EbWhxdVlCU1Jab0FQbzVTaWNOczBIckNQcVlYOWZ5NWtYcmlfbGRHZlJROHI5aw?oc=5",
+      "date": "2026-12-21",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "沖縄本島の南北を結ぶ鉄軌道の導入、沖縄県が政府と協議体設置へ調整…那覇市―名護市を結ぶルート想定",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDTUJiS2hYRzVrN2VReWpsR043S05ub1RuUFRtaGc2WjNhekRSMkhJd3FUWlltMjhLT2M3dGt1UFdMVm1OX3FnZUlINmFMSUdFTE1qeWtaUjlNLTdYUFRyX19mUkh0bW8tS3ZydUFlMlhYLUlh?oc=5",
+      "date": "2026-12-20",
+      "publisher": "読売新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "名護・21世紀の森公園内「あけみおてらす」に「森の棟」完成（RBC琉球放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SY2xrZDN1TGM1R3VOaVlCZXRPMGJIZjl0c0RhUXRWbk1TM2xDZGliOF9hN18zRFVybnNMdjhBdl9qY2ZUX29zR2dtTzVJUTlfX2RhZ1dlWDlBbVdacnRyOVpLUGVSaGZQeXI1RjlGQ3hFN0x6SXJzV3YwSHdpdDA?oc=5",
+      "date": "2026-12-21",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "冷たい風が刺激？ 沖縄でサクラ咲く 名護市の「うふまた」川沿いで [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43VmhFNlhlYWpfbnljWVFmYTlxZkt1RWNudnpoejc5OTEtOENfN0JUSEV5Wkd6VVJRYk5kUmk2NEI3aVVHQjg4UVNwUkl1WDNLeGloQ1pOUk5YQW9MMzFsZW1pal9OM2xYN0Q4QjBB?oc=5",
+      "date": "2026-12-21",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "織田、巨人施設を見学 プロ野球",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41dHBGaEZHX0lWanlHeTh0LVhENDdsUDB2MW9mMENKQmxKUC1LRzAzQ2Y1T2RWcHBGTG9iaEZZemdvdkdWSGllWjBEWm1rOEU3WjdLRg?oc=5",
+      "date": "2026-12-22",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "健康長寿目指してフェア 名護・久志 元甲子園球児アドバイスも",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRFJodGp1UEJ3Q2FiLVVCeWRkVnZTcnFJVEc2S0Z1cFU3N0E4clRvYUlDUm9teWs4ZjM0VGo4d090YkRvcjlra3pROUN0ekZfODVCcGNRMnBDcWpJUVE?oc=5",
+      "date": "2026-12-22",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "ＣＳハウジングが最優秀、特別賞 リフォーム協会九州・沖縄コンテスト 名護 入賞は８年連続",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LWUpUeE11Wi1kV21MaGRNRzdYNEpLWGZnd0FIMnVOSGU5eDZNZklLVi1aV3VJbWtMY2pyVEFHdGFtMjN5blE2SmhNTW1UdXZPdXlXSUNDX0d3UkRzdGc?oc=5",
+      "date": "2026-12-22",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "茨城の新２軍施設を報道公開 プロ野球",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYaW40Y3ZVTk9GTkhWTVFZRzJvaHlqM0xZUnBDblFpS2E2TlpCek9peEoyTm9YWExqMG5QLTc4LU9IYUdPUmxSeHRtcDVHXzBpbUlkWg?oc=5",
+      "date": "2026-12-21",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "元琴光喜の長男、鳴戸部屋へ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MQTB5WEJydlZCOUdMdXVJeG5BRU5aWjUyQk9zb0w0a196QXI3cERrVXdlZ29kQlBwbHdFbjdrYmdXQUhxblpRNkJQbjNHSGhxN1gzWg?oc=5",
+      "date": "2026-12-21",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "調査組織を立ち上げ 防衛省",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yQWVhZEFEZC0tRC0tRFVFZW9zM08taHlNWTAwZWdVN1B1RzJXcWdLMWItYTNkWGEybVJPWnpzZzd4UjNHWGQ0YlZUNlVqeFBVeWRUXw?oc=5",
+      "date": "2026-12-21",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "沖縄県名護市に「琉球アルファドライブ株式会社」を設立",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qaG5uc3hXLXppblZjUkNFQXNtVmtwTWhlbExhSUVWQldpelIxS3BBczR1VGx4NXhfNTE2LUhkNHAxR0hONzZQMjZScjNZeTNsS1BJSHFVVFVvY0ExMmE1cjNwTUJYbTNnazhz?oc=5",
+      "date": "2026-11-04",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "日中韓、気候変動で協力強化",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lb3JCdzdSYkMyeDhtR0l3eF9XUWNvWWRNVUhlUmlGeGctM0xsenVMclB4dHFQamZkaVVZaFAwblM1ejZnY0RiVHY1Xy01RFBjakU3Tw?oc=5",
+      "date": "2026-12-20",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "震災遺構、防災訴え１０年",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByT0tZLThWWWVuZ2JpNU9tcjAzRVpjSzhLRFo5VllmeUVyU2FsSEpySDNrVzNOU3h0UGdZWHR3YTZ6aDVHQzhuSWRPY3hPdUxqTW1GRw?oc=5",
+      "date": "2026-12-20",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "元日本代表の今野泰幸が引退 サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMndES19tZ1BjdHFYVmZzZDdVX29PU2w1MTY4SWtzYllEaFBnN2N5WUNFbjVDMlRYa29ycGlFa1RzaThIc0Y1S3RLYzZfU19iNUdHUw?oc=5",
+      "date": "2026-12-20",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "埼玉栄、３９年ぶりＶ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1peHJKaWhib1o0THZPdDZuVUNyRXByV1ZsT2JQWU9wd092WU04YW8zdm10Q2FULUJ0S2hWenlKd196VDFwMF9WbFU0M3BiRW1UVGtUNA?oc=5",
+      "date": "2026-12-20",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-22"
+    },
     {
       "title": "「道の真ん中で女性が倒れている」午前4時の通報 東村で80代重傷、名護署が捜査",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zYktlMmtrMWswSnVJTmo2eWlydzZMbmhINVo5VGF4N1FpQ1ZXZlZuTHlwOEJkTzdJRWhJM2h4X0Z3TGduX1hjWHNCcFdiS19KYWs0ZExUVzZiY29Oa0E?oc=5",
