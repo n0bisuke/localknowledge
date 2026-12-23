@@ -8,8 +8,14 @@
     "url": "https://www.city.nago.okinawa.jp/"
   },
   "method": "links",
-  "lastFetchedAt": "2026-12-22T02:53:42.671Z",
+  "lastFetchedAt": "2026-12-23T01:47:27.259Z",
   "items": [
+    {
+      "title": "【お知らせ】マイナポータル（サービス検索・電子申請機能）の停止について",
+      "url": "https://www.city.nago.okinawa.jp/articles/2026122200027/",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-23"
+    },
     {
       "title": "【OISTサイエンスフェスティバル2027】開催のお知らせ",
       "url": "https://www.city.nago.okinawa.jp/articles/2026121600033/",

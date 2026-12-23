@@ -9,8 +9,99 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-22T02:53:42.671Z",
+  "lastFetchedAt": "2026-12-23T01:47:27.259Z",
   "items": [
+    {
+      "title": "AIの活用や課題学ぶ講演会 名護市の桜中学校 （沖縄テレビOTV）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzZ3c4empOMTRwYWJsV1pBR2tCdWFvT0lPUk9UM2tORkRMNUtiX3c3Ynllc1I4Q3ROd3VScFBBdW1wMTF0OTJzUVUzd1Bla3EyMF9tNTkzUjJyX2NYWEFLU052alBFNjk3NktzVDlkWUJwSkNuSmVUd01rYTdXRTg?oc=5",
+      "date": "2026-12-22",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "名護市、水道料金を一律15％引き上げへ 来年6月算定分から 市議会可決",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Bd0lTcnpDX2lQYnBpbEs4NGdEOUlnVHdpTHdPMHJONHhUX25GOGhUY1YxYnllQ1A3c282LVNLSmR6UXFZY1hUOENHRV8wRUREeVpVVG9CcUdSVjZjV0E?oc=5",
+      "date": "2026-12-22",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "AIの活用や課題学ぶ講演会 名護市の桜中学校",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Tk0wVEtJaG5IVDhoYkJQMTYweWltNC1ESzl0NE5fdTdXcGJVM3VMWDFMUGhTS0h1aGJVQzZBUkJBZWg1UU1BcEpFd3k1ekRzNjNsX3Y5Wlc4X0xmcm41NE0wRDVWQUZsOTJaYkdR?oc=5",
+      "date": "2026-12-22",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "「放射線装置導入を」 基幹病院 名護議会意見書",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RU5aaXJfTE9aa0JqbHdTM3VETGtDcGFDd09nejhjc2x0bTRKM2JFTzRoSnJENEozbzl4Ry1KanRla3B4c1pVWlM3a3pQR0I2eDZDSXVRUkMzZzBUc2c?oc=5",
+      "date": "2026-12-23",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "名護の「山川畳店」が60周年 親子3代で継承、記念イベントも（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9maVhMaktscEFNeDNMdmJDSmwwbkRhX0RxXzdaRURkY0lVXzFjdm9zdXB2VzhrcUlqWkt2VHBLVGR0ZmVaTlVMTmV1T3E0azVrTkdVSDZrYjZJR0EyWndJS0ZhamVJQTMyWGsxbmo3cUxWZWgxZjNUbHBuME1fV2c?oc=5",
+      "date": "2026-12-22",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "AIの活用や課題学ぶ講演会 名護市の桜中学校",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96dlRHZy1tY1N6MTl3NVBKcVFwX0R5Nk41SW5lUWlJUHVYRTh1X2RDWFdOY19yVHFNQ2pMaV9iWGxpQ1p6X3VhMnJfZDBCQQ?oc=5",
+      "date": "2026-12-22",
+      "publisher": "FNNプライムオンライン",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "「山川畳店」で制作する「命名畳」",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JYlpMOFZIZ3ctcmRQQjRETFZlLXJFcUpsVF9pNTBUd3h5TjlrOFRUVEp4anozbEwteXJMR2hoVUtON0s0SjZKUDFkcFA4NXNNWFJudFlR?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "「山川畳店」店主の山川宗一郎さんと父・宗俊さん",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbktMRXhfZjRVNXB3SGVuaEkyMV9nMjU3blJQaDNaSjlxUUpuellfakdVeXlWWkpfT21KamdWS0lJX3czU3N4ZE94cWVfNkZhcFhybnZB?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "上皇さま、９３歳に",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IX0dnSm1OQVMxT3FROGhzeHlqQU5sd1hhWGpBZzZjQ0JUcWsydndsRXBuY0lHNl9ublN1RmlRNWhMVktLR0ZGR1pReVotQmRQMW9idw?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "谷川萌々子、Ｗ杯「楽しみ」 サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhVWJUYXJjcXdQUWpSMVQ5MDdSejZ1Rm9xU0ZUZlQ1ZllJN3ZPQjJPS3dQUElkUDJmZ0lTYUNOcDZ6RjJYT1BnVEJ1Z2RkTjF6V0Y3dQ?oc=5",
+      "date": "2026-12-22",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "沖縄スペース、名護市「あけみおてらす」にセレクトショップを開業します",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DYXFaeE0wdEZrNGhFSXl6VmxmZHJDNTg2blo3Sm12VVRwcFpWTkZiUlRXd3FXRHVmMml3eW1HYUlOUDJXZWJoY2NwRVdoZ3pKLTJLQ3dSMHJxb3VYUW0zbkdxRkZCOUkxUEdn?oc=5",
+      "date": "2026-10-26",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "樋口陽一さん死去、９２歳",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMkg2X2tmcFNwUnZLNWxpdGdSTGJsT3RGU3VLbG5USlphR18zR0pDSUVRdWlyODhoVG1Qby1yeFRvMXVvZHN4bWZYWTlhVTJ0UUNOcQ?oc=5",
+      "date": "2026-12-22",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "title": "蔵内氏、金銭授受を否定",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFR3I3TzZJYjBPdmFvM25OejhGTFZzbl96ellnS0wwUHBsTVJfVUlCUl9PVEk5ek8wYmltS0NTcEZDT0tyUE5pSTJSejVBb05kVExMWg?oc=5",
+      "date": "2026-12-21",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-23"
+    },
     {
       "title": "国連、暫定総長にポラード次長",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HOTRqLVJhcVM5eVo2MXllRjFRMVJLX1ZlckJ5cHV4TXowODJra1BFMnJDTmlONmVxYTJpbGplQ0RuTl9oVmUtWkg3T2tfYnVoc2RPSg?oc=5",
