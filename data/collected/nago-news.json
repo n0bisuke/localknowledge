@@ -9,8 +9,183 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-23T01:47:27.259Z",
+  "lastFetchedAt": "2026-12-24T01:57:38.968Z",
   "items": [
+    {
+      "title": "名護に韓国料理店「ソンマ」 「スンドゥブ」売りに（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNLUlNZk12TnVTZUJWSHNLQ09lX2hrdEUwUG0zdG9pRlZGTVFaeDBkd0J1bUZ6UldXUVZQc1k0NjIzQzFrdGtQSzhoeG5peHFwQXU2VWF0X1VULTZQQ1plT09TeVh3OTQ1U21WRng3UmpmRkEyMDFXRFFRSUtGdWc?oc=5",
+      "date": "2026-12-23",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "玉城政光さん大臣表彰 人権擁護委員、名護で伝達式",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kd2tlcFFfSmljdnRzamNjWmxISkxGVVAzUmJWUHpOcUlLNWQzXzEtSmlMb05wWXI0UlpfSU9uYmJreDlzR0ZVR2ZiblhFVzAwYXJ0NkFkQ0VJd3U2Ymc?oc=5",
+      "date": "2026-12-24",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "辺野古移設をめぐる訴訟、差し戻し審始まる 原告「裁決誤っている」 [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ycDJ0bXg5a0tPMkRBbi1FbzN1Ny1mWEMycjJ5TkRXTmFTNFFvSGhNTDdDdDVoZlVVcGI1dEhfYlFmamFpY0JoSWFteGZrdnZ4S1pWTWVxNy1hUC1xSUNtd1V2d3BtNmM?oc=5",
+      "date": "2026-12-23",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "ＡＩの活用や課題学ぶ講演会 名護市の桜中学校",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BX2xURllvTmFHRWd5VUswTnY1elpmcEE5RVBMdWFMRjR2R3dvdFA2UTBVdFlocGpLdWJYN1ZTUEtlb3hBVnloS3BmQzlTV2J1Z1NoVENPaFRkSTBwT25yeGNXbXFrYUZBelVn?oc=5",
+      "date": "2026-12-23",
+      "publisher": "OTV 沖縄テレビ放送",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "国連、暫定総長にポラード氏任命",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSOGhTa3BLQ3FoQXRoTS04N3FUYmZLVWhWdU9YOUpUUGVIcHhYWUpzbjNNSkNiTjRaWGdfM3IwX3RIbUJMLS1haTdWWkNkMVR5QlpMdg?oc=5",
+      "date": "2026-12-24",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "韓国料理店「ソンマ」店内",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQ01QdG9tZEdjRldtaXJndjJ6NHlRaW9vMWtIYTFGZzdkd2s5eUtoQVllV3RZeG03RFhyOEM4b3dvdGxlSmZLYnBCMlFqcXdQS3A2d1dR?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "AI時代、どんな力を伸ばす？ オープンAIの水越さんと桜中生徒 対話し考える 名護・沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SNS13QWhSV1BZYlgyQ1JJVkZjRk5ueU91ekNMVHhhakR6dHFSZGNmS3VwYnNkY0pYM1RscnkzbkxHWTgyRFhrR0V4VGllUGd0ejFNODVJZEdqNGZjdnc?oc=5",
+      "date": "2026-12-24",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "辺野古、埋め立て計画の1・4%「完成」 国が県に通知 汚水処理施設を移設へ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CZVJ1MGM1MlRHUW5YdDV5bEJKakROZ0p6UjN1YzU3X0x2MmhHcl9MaEkyYnc2NU9weHdnNHM0S3dCMGRNUkVLcVJYWGpRcjlydUJ3UmxoY2kzR3hpc2tfaHRR?oc=5",
+      "date": "2026-12-23",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "辺野古の新基地建設で初の竣工通知 沖縄防衛局が県に 埋め立て地一部、全体の1.4%",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSDlHRGFBOG5rb3dvRlJZUDA2MU5kaWJmYVpVUFVTdkNKc2V3NnFaMWdsNWNSeUVnY3hRUjVMdWxueGppYkVvTzdCR0gwTmxCb2pqa09QdUFQNmxTMnc?oc=5",
+      "date": "2026-12-23",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "花博へ小学生が壁面アート 横浜市",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XaG81ODRlcC1jdTN4cDBEX3dSaHFFX3BjalBpZWRVS1ZJWThEUFVvaVFGYmt3Vk1DRFpPZy11dEZmcFY4M3lnd29obExDUXNrLVBHWg?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "株主提案、議決権「１％以上」に",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ySWtuNW41aFR1ODlRQ2hNSnB6d1BVZ1liUHNMNTJDX2prZjJVbjNVb3M0SmV1THE3VGlMbDBkZTJlZmQ4QmEtZzNjam5ZS1lJUTRRZg?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "辺野古埋め立て一部完了、沖縄県に初通知",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sc0pNemV4WFdHQ2lyS0k1Y2FmbkNfQlFWX3lqdmhISXhQaVg3UzNwQlRGVV9kWkpjbmdweVhLdVMtbGE2MEU2ZTRrMXlhbm5KaXFwZlZnR1dZU0RnSGc?oc=5",
+      "date": "2026-12-23",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "冷たい風が刺激？ 沖縄でサクラ咲く 名護市の通称「うふまた」川沿いで",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16cFkxdnVOU3l0enkwNnpGeU5Tdk40V3d5bWlMa1d0WEpXRnNpRnNWS1JCSG1JY0gtbUZZQ2Y0UWYzUzktZEt1cDlobUVoZkswbjRWZktQX1pENkoyQ0NJaExQUlNReTFuZmhBX2V3?oc=5",
+      "date": "2026-12-20",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "村田諒太氏、帝拳ジム会長に就任",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fajRwVC1ELWVHakxjRVRjcmptVmo4ZzlxS2VoQy02UWVqUWZ4Tzl1cGtia0NDckI3OFRtOVJLUG9oVHhaMDYweTRySGdFWm5IQWkwQw?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "上皇さま和歌集、来年１月刊行",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5QmI0aE5vMHVaSVp1TmROaVFHRWs0NWxDWGlNVFZXYUgtMU5jWVE1dXB3TTdYOXowR0dKT2VSek1GdkRZZ1gxZ1lqVWdsWDdlWi16Yg?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "インタビューに答える松山 男子ゴルフ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcnZ4WmRGSzk2dnNXTUtJZktaaGJDUm5TZVFfRHFWZGpyOHR0aFBsWV95RWNtcGoxbHNhM0tsQ2FBYlBmN3hyQTg5dEtTVkEwZFk2YQ?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "京成押上線で車両脱線",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YM0hESmFVVWVzT0RYZHA0WFNiZGxIZDR1ckUxOHoteHF4ZUtVMkdiVlNsS1ItdVoxWTVMUWJVZHpVODhzNko5MFFjdUtsTGF2a3R3Mg?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "全国高校駅伝 男子エナジック55位、女子名護57位 Vは埼玉栄と長野東【上位結果と県勢タイム】",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81OWhyNUtiZHh4VlNzSnA3d09xdmxCZ0VxQjV3MkRVMzRsMkhFWmwwa3hGTmNXRHNCVHFHb01mRVJEWjVVbWowWjgyUzdwLW82eXhGWXNSbnZnT0IyR0E?oc=5",
+      "date": "2026-12-21",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "米・イスラエル首脳が会談",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MDlqaGZPUFlWLWc1Q2s5b3pWZ2N2RWEwVE54OGJ6SDJBbEtyRG9oWWd4WkZCangtY2ViaXN4R25rZVl6NXZhVlR2eTBiMmRzOElMdA?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "浜岡原発３基、停止長期化へ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NbHhXTjJGajhTQUJlcUxIeTBCU3IzYWM3ckE5ZmFxQUFuZEV5SW1PTE1aUnNhRmU1R1NyNDQ5SUhqXy1zdElKWkt2ZU5wRWI3Nkx1Ng?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "人類初、宇宙船「完全回収」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6dFNTakgya1A4Q2FRWElxT1dHQ3hoei1FdlNJUlAwMjNFRmpacEtvS19oaG05eThaV3c5ZWFjQjNCcC1Wd3hTcjRMbjdmOEFQNFNXYQ?oc=5",
+      "date": "2026-12-23",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "インフラ輸出、３０年に５０兆円",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11U1BYTzNuVGJDWHBJSUpMdGhtNHJ4aXR4c2hFSE9EN2lzYWMxc2tjYno0dVM4QV9hM2hoaTNiSWtKdTNsU0pOb0VFZFpMdWFUQWJnWA?oc=5",
+      "date": "2026-12-22",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "[連載] 辺野古に集う活動家たち① 抵抗の思想、生徒に伝えた10年 同志社国際の沖縄研修 読谷コース担当者の素顔",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IMkNrSTZUeHZ3RXRpY05GdTQ5VUo4OVlqZU53V3I0OUVtcmVEc3JuYzZRV1Fid1hsUFh4WDcxazk2RnV5TUxUZW5LRTg3LVZEbW9za3NtdkY?oc=5",
+      "date": "2026-12-23",
+      "publisher": "沖縄八重山日報",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "【登壇企業募集】沖縄・名護で新たな事業機会をつくる「NAGO NEW STARTUP AWARD 2027」、本日より募集開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53QUJuZi1qclFoMGRoZUxZdWc0elFzVjlzaUJhaXdDQXhCTjFfSUE2ZEFNTm0yU05KODNqTHAzWWw0eVVXbnIwbTdzaHNoczVROG5DNWowSjVaLVlNV3BHT3h0MUpIVTBZZXlJ?oc=5",
+      "date": "2026-12-07",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "名護市21世紀の森公園「あけみおてらす」森の棟グランドオープン | 株式会社ゆがふホールディングスのプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wQ1MxNHNXRG41YmZhQ2JVVVZybmdjeGNLd3V3RzMxT1ZURkUxMFlLVGs5QVNkZld4d2NNb2ZmMWRCNk55SDFRSkxZeExuaVZFU2V5aVh3RkYzWXh6XzRHdzE0a2RvLXF2dlZ3?oc=5",
+      "date": "2026-10-22",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-24"
+    },
     {
       "title": "AIの活用や課題学ぶ講演会 名護市の桜中学校 （沖縄テレビOTV）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzZ3c4empOMTRwYWJsV1pBR2tCdWFvT0lPUk9UM2tORkRMNUtiX3c3Ynllc1I4Q3ROd3VScFBBdW1wMTF0OTJzUVUzd1Bla3EyMF9tNTkzUjJyX2NYWEFLU052alBFNjk3NktzVDlkWUJwSkNuSmVUd01rYTdXRTg?oc=5",

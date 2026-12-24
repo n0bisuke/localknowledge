@@ -9,8 +9,22 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-23T01:47:27.259Z",
+  "lastFetchedAt": "2026-12-24T01:57:38.968Z",
   "items": [
+    {
+      "title": "みつばモビリティ、沖縄県国頭村で公共ライドシェアの実証実験を開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11ZFFQNENCUkg3TlgyeUl3VDhvcVZXSTRucklCam15YUVFdjZDcVdjX3Z0dWVpSEhBMWN2T2l1TEtRd1hQWWVOeXNVN1hKeGJxblpLT2R1ZktDdExXa3g5VWV3REpIcXlfY0lr?oc=5",
+      "date": "2026-11-16",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "コカ･コーラシステム、沖縄県国頭村と水資源保全に関する",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TVR3NGdjOTZ1dzZoX05EcHRGVjlMT2RkVklKRkFnWnc5eldEQXZ6ckplTjExSWJFSHFOdklWaE82TFZoWWN1NTM5UDFoeldHWlhmbmgyRTBMZDN1cUE5ck1MU1ZDd0x6SzlKRU13?oc=5",
+      "date": "2026-12-01",
+      "publisher": "Coca-Cola",
+      "firstSeen": "2026-12-24"
+    },
     {
       "title": "「心苦しかった」宮城前国頭村長 北部訓練場ヘリパッド移設 オスプレイ墜落、世界自然遺産登録との狭間で 沖縄",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ0JlMVRoQy05cGZSMG5IWVpJU3RadTFZaUVvSmVqQ3laTUVkR2t1TVZMUWhJWjdjbUVnZXZrbDNHdVhiXy13OE8tVFZzNWdFU0YtUmRTQ3V0a2h3UGVKTA?oc=5",
