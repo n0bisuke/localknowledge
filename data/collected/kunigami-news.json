@@ -9,8 +9,92 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-26T01:49:09.791Z",
+  "lastFetchedAt": "2026-12-27T01:02:46.141Z",
   "items": [
+    {
+      "title": "「ワオ！」寒い！ 国頭村奥で10．6度 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfS3ZHWVNVRmdLVzJUbnNfVFlYWkJNM1h0c0hRT29Gd0U3Z2Qxa2lmYkVVX01GLXozcVFwXy1GejNYbkhvNFNOd2xsMnczTmJOX0V4VXIwSXd3cW1pNmdoZzBLM3lSdkwyVWhsMWZTc1VaRjlNWUVjS0NSUkgxeFk?oc=5",
+      "date": "2026-12-27",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "沖縄 寒～い 国頭奥で9．9度 今季一番の冷え込み",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Pek8tTmN4Z0NyWWFXeWdoRnZiVUY2Rk9Oa3VSckhNQ2Ffakd2T3otX2ppZDd1YzVZcUhfUjhZSXFmMEotU2pCTUVDNzU0dDdpclVGb05STTM5V3c2Unc?oc=5",
+      "date": "2026-12-27",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "ワオ！寒い 国頭村奥で１０．６度",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tWExwRFU2emJyUm9oa2V0VThYdkVPWEJzc01kQzlnMVNVTVRZWVlvQmJYeGl5ZEE3aW1kOWFUcWdDTzVfWkRtNkk2dTZUckU1OGpoUmM4aEliNnA1VHdKeHRn?oc=5",
+      "date": "2026-12-27",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "3代目ヤンバルクイナに名前を 沖縄・国頭村が1月9日まで募集 [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93R0l1dkNzTUJqWHhrSGVHWHFvdWJlcU9RTXNQeWJNWWJnbjJXUV9OODNIUGxWNFc0bW9ocHA2WDFNOHNNWkZ0Z2NiZXhadE9WRzc0YUVSaDkwTEJGMWFBWGEydm15M0E?oc=5",
+      "date": "2026-12-26",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "「ワオ！」寒い！ 国頭村奥で10．6度 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kTWROXzBPYW8wbkYwQmQwOFlIeTR6TGRaTHVhSW5uaDlzN3luUlJQVjhEeExTSm42TE5TUFQ0RnBUUHZaUWZEeGtQUQ?oc=5",
+      "date": "2026-12-27",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "「ワオ！」寒い！ 国頭村奥で10．6度 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5VFFOeWtOLTBvNVd5YVdkSUVpT3E0Y0xxTG84eVhQOVk2dVdoQWcxaG5GOHNVR2hhNXplU0RubW5UbVA4Wjc3Mml0am15WkJ5X0ZIVzZMV3A2eWM5UnVUTA?oc=5",
+      "date": "2026-12-27",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "まん丸いおしりがチャームポイント 3代目ヤンバルクイナに名前を付けて 国頭村が募集、1月9日まで（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNlVEakJFZEoyLU5WU1I3ZXFoM0h5WDBERXFDRi0tdm1kc29uZTZKeTJWRWRWbTVUQS1UTHMwMFFxX284WVp4a0FfYmdSZlNyS0JWYWpRbExWQXJERGJSQ1JRTC1PQ3dwZTZuNVMtQVZvdGlPMUFwMEV1RWJpVXc?oc=5",
+      "date": "2026-12-25",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "沖縄、真冬並みの寒さ 国頭村奥で9.9度 観測25カ所中、24地点で今季最低気温",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamN2ekFja09fWEJxTXR4alNXRnhQakw1bnJ1akJZb3NrTGJmRXFjc1A3Z0JzUHFXUWhRaXp4V01lbWNfeEpTQ1ZUN0hsR2Q1QzFvRE4xcjhPdF9OdVl2SGhWalRERlJxa0dQZVBDWERucFB5V1dEZHhPLVNhZjRiYXBaONIBiAFBVV95cUxOdkhUT3p0YXB2MDdBVi02bHdIcEQzVjR5WFd0ZkZQVDZST21iUGRIbkF6REpJVVhMS1V5YVIwV2xNWjV5X2NqN0lkX2ctcDVFQjZVWEFDamJKaFVoVk54VElWMzRDdUFuT3MyQUdadnBjYm84RnUxNUhQcjl0aTBuZ1NsLXpfRkVy?oc=5",
+      "date": "2026-12-27",
+      "publisher": "ｄメニューニュース",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "3代目ヤンバルクイナに名前を 沖縄・国頭村が1月9日まで募集 [沖縄県]",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFOVhmd0pOTTZPaW4zNUVfVS1vSmpSalVfRnNVbkZPOEhjdzFFOG9fZXVjb212V1JEYXBRdFctVndZU2x4eU9oZ0g1YWMxekNqVVI5V3hZc2NHZ2hMTXlzS09ZVWF4dW9HY3N6LUF3?oc=5",
+      "date": "2026-12-26",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "沖縄、真冬並みの寒さ 国頭村奥で9.9度 観測25カ所中、24地点で今季最低気温",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ydG5wczdZSXFrRlhQbGZtSklVTzZqRUhycVpCZU9yU011OEJMQjBXZ2NCZVg0SHZna3dfaEhHVXFoNDZkaUVQajVFbw?oc=5",
+      "date": "2026-12-27",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "沖縄、真冬並みの寒さ 国頭村奥で9.9度 観測25カ所中、24地点で今季最低気温",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOEQ2dEgwYzhkMU1CcVJyX2hPY3o3ZzB0WmhFcXhjZGdReU1HODFpMTE2SzhQX0ZsRlNBYUo0ZFd3ZkVmSHAzLURZU0JjTlFmdE5kYzR6SmtlTGd3VnFqSjdKWVlyUF9CYm55ZHZmX3ozTlpick5qbTh1cDFFX0tGNA?oc=5",
+      "date": "2026-12-27",
+      "publisher": "UQライフ",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "北風ビューッ、沖縄にも冬の寒さ 各地で今季最低気温 国頭村奥では14.2度 (沖縄タイムス)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzdCMjRLYU1YYUVldXptUTl0TmtBSEJDOS1yYkFZN2wtb3NCbXBaUHlRQ1N1MjRKN3cxYW02dG4tMDZfeWpfaFFpLWdqQmpUY0Q1QWVpTTYzOU9FZktyTTQ2SWZ5QUtIUFhHY0lMaTVVRTc2Z21RVlJhUEc0LWtkdHZ4bWFHMHA3VmVtWkZn?oc=5",
+      "date": "2026-12-21",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-27"
+    },
     {
       "title": "まん丸いおしりがチャームポイント 3代目ヤンバルクイナに名前を付けて 国頭村が募集、1月9日まで（沖縄タイムス）",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjlIN2E1OERVRWlJajVLMFpXUU1pdUd2Y2JCWHUxT2c3TFhNdGl0MTBsQVZWRERqS0EwQkRhSXdaQmw3U2hJRm5nZ3hzTkV0TmY3WGZkTnk4bkVrMDl5ZFU0OUxVbU9nSFY3OE5uMnNtbVdRbHZjZUY1ZVBBZlVvYlpyRjJGRGZjdlA0WUd3?oc=5",

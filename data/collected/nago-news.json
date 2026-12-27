@@ -9,8 +9,197 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-26T01:49:09.791Z",
+  "lastFetchedAt": "2026-12-27T01:02:46.141Z",
   "items": [
+    {
+      "title": "一括交付金は893億円 名護市には防衛省が新交付金15億円 2027年度沖縄関係予算案",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1waEhkbjRyNmppNTlab2lvWnBXWjZrazd0aktCd0NRM2N3RC1Vdm1CZU1MV2hNUEdkOXFvVVlrV3pENU1GYjd6blJoLVFmVEJHRWk0aklpQ09oTGpzc3hPZVl3?oc=5",
+      "date": "2026-12-26",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "名護市へ来年度15億円超 再編交付金期限切れ 新制度を創設",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lRWlOYU1NODNDZnBMUFB0ak1TNkdhRVF1Xzd6QWI4THlyU0FsQVZtV0wzTnc4UFhvQXRJbFlMWTExd3F2LS1nLXI4WHd0VU94UGZxaGdrb0JQbTIwSUE?oc=5",
+      "date": "2026-12-26",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "政府、名護交付金で新制度 辺野古移設の地元理解狙い（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PY3pSNExfZEVPVUZSOHoyUkNTcGxrV3puNEwtcE42QlZ3dUdfZDh3QndUTjVsOG1RcElOQmVHaEpiQUlIcVJnUzFUR3JBeUs2SkdxOGtyZHZhWEpHTDNCUFgweGZMbkV0M1FEQlFxRVBfYlNtb3R4VVlGXzItcFk?oc=5",
+      "date": "2026-12-25",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "「ポケふた」の設置に合わせて訪れたポケモンファン",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OZFdkWkdkMzJqVFgxMVpPRU5DM0JFZElRQm1tTHVocWZQQmU1V183LUJJNlVvaDBDUndNM1ZnVG9rX3hNeUZEaVlfT0xtX3RKaHVXMFZR?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "■交際相手にＤＶ男逮捕、名護署",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRUl2WVJaaV9NTXFKUWZmczVvV0dNQVg0QnJMTHpjWnlmNVhjdUEtT25uTnkwaTVtRlB2TF9wS3dVUWl6Rm9qZXR2cC1iMmZwOEplc1VRd2Vvb3F0UXVaVw?oc=5",
+      "date": "2026-12-27",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "名護市中心市街地の再整備に向けた住民説明会の様子",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fTkJ3RkNzWUwyeDFGLUlNa0htRHB5SFNTeEk3bkp0QmdGSGl3LTZDR0hjaXlkWFNNWnctWHBCRWNUUFIyTGlOZkZ2Z1BCRDBUR3g4Zkh3?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "道の駅「サンライズひがし」の「ポケふた」",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrcmtQdkhWNDZZQURmODlMc2tDOGtUSHJFUHd3bDVIaDh2M09tVlgyVTcycFc1N05yTkFGdTVRRTNJNWo5NV9Fc0VqazE2Q05Rc01XbjdB?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "「米軍再編交付金」終了で新制度、名護市に来年度約15億3000万円の新交付金を計上",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00RVptQk5fOXFNa19RbUZqYkhvY2NGcExiREJpMnBIZnRiME1jMEkwUktxRDlrOFB3SHh4MXQxMWl1dXRRaXNBRnNBa2RQaF9ENXg5RXdEOFM1X1FmSFZ6WW1WNjVzR1E?oc=5",
+      "date": "2026-12-26",
+      "publisher": "TBS NEWS DIG",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "THE SURF BEACHSIDE TERRACE名護市主催「Out of KidZania in なご 2027」に出展",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Jd0dvU2FxY3EySWtWLUNWc3gwNlJycnZORGx0VUliZm54WjlqTkFad1hrWGxqMDY2dVhxejZWY3p4U0dObFN0MGdqVkFmcXg5LUlCd3RZOHExZnZFV04wZ01zU01WUQ?oc=5",
+      "date": "2026-12-25",
+      "publisher": "アットエス",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "「米軍再編交付金」終了で新制度、名護市に来年度約15億3000万円の新交付金を計上 (RBC琉球放送)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1F5bm9tV2ZpVENFaDFIOGszeHA1Z0xwYWpPbHFreVF6WV9JVWxGVHltMnQ2cXotOHhlLXV4ckRQdlJaRVJwQ04xOWplTnpSSWltY1pnNXhsM1lnUXJXU2FRb1h0QmFpV0Rmd0ZfQzJMTFVGQ3dKSVZ5c21DV2FTZmRzaVhoWmMzODEzaFR3?oc=5",
+      "date": "2026-12-26",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "名護中心市街地の再整備、説明会 道路拡幅や交通ターミナル整備を計画",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2d1h2VGVGR09IWlRXNTdNLXVOU2NJR18tc1drNUtqa244b0dIOVNYY3RsRVRnNHVFRkljN0R0a090Z2htOVVSWFhXTzMtek43b1E?oc=5",
+      "date": "2026-12-25",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "日本海側中心に大雪",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsc2F5RmtIN3BYMndMYld4ZkdtWDJIU3ZZa3l4SVg0elFJbEZOVncwaHNlSUVXeHZJMkhVNGtPaWtHZk9Hc1BCSktwNXBqMWQ0N3ZmLQ?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "短期養殖マグロ、飲食店に広がり",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03aTVmcWdFNG5UdEh6b2xFUFZ0WWx1WndzaTZGR3RoWnlma1F2QWY0SDFuY0dQSGFCaGZfeHpvTmRncGtHZG01ajhkcWVfZFZFNHFRZQ?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "ワオ！寒い 国頭村奥で１０．６度",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tWExwRFU2emJyUm9oa2V0VThYdkVPWEJzc01kQzlnMVNVTVRZWVlvQmJYeGl5ZEE3aW1kOWFUcWdDTzVfWkRtNkk2dTZUckU1OGpoUmM4aEliNnA1VHdKeHRn?oc=5",
+      "date": "2026-12-27",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "本田真凜、宇野昌磨組はＲＤ４位",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hVTZNb3JqVkpmVUh3dlREUlYxZlNjVzl1U3JYZC1lOVlWUGlFck5salBHSG4zMFdGNkVyaTgta2p1YXBvWlRFYnEyQ2Q3UjBRNENTSQ?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "スタースポットが優勝",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GanpOMHdPUXBUWl9IRWxSUDNFS0pqY2hHb1JiamRCaDNjMUNXT3ZoTGptTmxrVENScnZpTHl2dnY2Nk1jVm5Ob0RYNzFfUmlIWm1MLQ?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "政府、名護交付金で新制度 辺野古移設の地元理解狙い",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuNFVuSmZwZTZrT3AxOWM5UUMzSzEzZ0tEd1k2TjhVdWFzdkV3R2ktdUpkalZUcXJRNWNrSVhQdXVnZHFlWDZKc19oYw?oc=5",
+      "date": "2026-12-25",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "Ｘマス停戦終了、戦闘再燃",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSE5IMG1mRkUtcTJ0cnZkYlV2cXZjWnVHbkVQV0lCd3doWHhteXRLSVFBUy0waTNlSFY3S2JxUHhVa0JLMk9wVUszaU93Zy1udmUzOA?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "ラグビー名護きょう初戦 花園で開幕",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uNTNYNHpqOXExZEVCM01na201YUd4dEJNMGNYc1gyeWVydlhfWWtQSV8zNTZWTGRCVkZIM2ViWWF5ZG9qek9qb2tOVTVNUG5ROVB6aVk4RHQ0b3doQXc?oc=5",
+      "date": "2026-12-27",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "中国国境近くにスキーリゾート完工",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UWnlfM29pempFSkwxVjRTZW9MbkFtMDQyODVTR2RXRkE0NUEzTFZIR0RWR00wcC0tMHdHbVI2UFotLVQyUTdlWmY4SW56a3NseDBhaw?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "【PR TIMES】ディアーズ・ブレインホールディングス名護市民への地域還元ウエディング企画を2日間開催",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XTkUxYkt4bjFrYnJPamVyR2hlSnU4bVJVczhzM251M3pzSDZLel94dHlUMW9zMHpvY00xZnIyYTQ4eHZPczE0MkthbHd1VG16TDlUM24tZ0lhVUFDcmNV?oc=5",
+      "date": "2026-12-25",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "希少種保全へ開発に配慮義務",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uOXQtYi1STlJaSlFDYVE4OFNQU0dtVHB0RFAyRUk5eGl2aW1vWVdvaklUeWFiNUQwY0lXLTZUbkVFZ3plOWl3NjBYZDN5VXlHTHJHbg?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "世田谷一家殺害で追悼集会",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wYVVJNG80YlZKZGJVZnd3NWpQeGpHSXBPaXJpLURyWTFLOHJlbTd4OTM5N0FZdmF3aVhZUTROLWR0ZlNHc05nc2p4ZEJCTmxnb3NvYg?oc=5",
+      "date": "2026-12-26",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "政府、名護交付金で新制度創設",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00N3N0bGhfZkYxU004Q2lmdmhwZFFiTFoyMVZzYlhUZWxSbXNNb3VKeWZwa0VjaUZkX1BtRFhqSXN3V0M5QTNGWFllUUt0Y2VheHhBMVpIMEE?oc=5",
+      "date": "2026-12-25",
+      "publisher": "京都新聞デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "【シン・ザ・モアイ（34）】名水会 名護高11期、健康と絆を維持",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VQndDNTgwVU9QODFVZ21JTF94MmxCc2xsTXUtS2I4S2hSVUttbVBQbjNHY2RReEZDd1AzZklyRngxb3dpaVBGemJJREJqT3IwcDJfUEJLUnZ1dVhUVkE?oc=5",
+      "date": "2026-12-26",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "政府、名護交付金で新制度 辺野古移設の地元理解狙い",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uaFJHdXhrY2hZSWhxaURoVUhLdEhjNUsySU9WYjFweDFjVVVza0NsMXpQZzh3TTByZXF0WjI4cG1wSnJZcTE2Mzl1U2FKV3AtNjZFeXBOYUFRQS01amtiYW4zYw?oc=5",
+      "date": "2026-12-25",
+      "publisher": "河北新報オンライン",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "title": "同志国協力、後方支援の２局新設",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tbVpIM1RYUGNOcmFrSDJYMGIyTjUyUXhQTXR5dzd0c09QSkJwdXhqcDQxNmpSb0FLelliWXd2NHl2dGJkZUZLYVlFOFNnbDRHaE02aw?oc=5",
+      "date": "2026-12-25",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-27"
+    },
     {
       "title": "「米軍再編交付金」終了で新制度、名護市に来年度約15億3000万円の新交付金を計上（RBC琉球放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqMUQwVmhFdlhnb3V0V2pyek9jc01KNTNpeEswOC1ta2dJcFJZQ2J5eDNBVkV5S1hBWkZUT0RyQ2NsUXJGbFhvWWE4OHlXYzdmMGVTNmNUTHU4ZnVCTkNqaUdHdjhOc1dSNEstTGhzc0ctSzRQTVY1VVlYZGpjNE0?oc=5",
