@@ -9,8 +9,78 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-28T01:43:27.264Z",
+  "lastFetchedAt": "2026-12-29T04:01:37.021Z",
   "items": [
+    {
+      "title": "水源を守り、赤土流出を防ぐ 沖縄・国頭村とコカ・コーラが進める森と海の保全活動",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjcUFpRU1ac213SndpN0hKV3dpckdWYzhPelFfZUlIeWc5T2RJMmhPd1hlY0c5NURVc0ktU0xGMVBTRmNZWGlyYlJBUllBNzJmOVhsdzRR?oc=5",
+      "date": "2026-12-28",
+      "publisher": "朝日新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "国頭村奥で8.9度 沖縄、冬の寒さ続く 25観測地点中20地点で今季最低気温（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XaDJhYXNaUkZ5d3NLX3psMkk2QXhLYjE2cndNbndNTFAyVlhFM3NLUTVHMUNhVmtOUzYzc0wtaTRsQXZweGxvRXA5ZVl4WkQ0ZEVsT3VzTE5KU2lBdGR1S3RGb0hMZ0VzX0FucGJJS0c4Qkctb21GSzM3QklkMU0?oc=5",
+      "date": "2026-12-28",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "沖縄、真冬並みの寒さ 国頭村奥で9.9度 観測25カ所中、24地点で今季最低気温（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMEEzNkVxUXhLSnp6VXhLcGhYWFYwdVIxVzh1Y1FZQnpqNUI2bTNVSzFqWHpjM1lJY2x1VW1memJxVXdMRzQzQkNUcndVMF9KdUd6TWZ3dHlZa1lhUHlzZ24tYS1NNUladzZGTXZWeW9veVV2aThSUUV5dTlwZG8?oc=5",
+      "date": "2026-12-27",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "沖縄、真冬並みの寒さ 国頭村奥で9.9度 観測25カ所中、24地点で今季最低気温",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52LVBBZ1BfNTYteUJ0Y2x3dlcyeGpKYUx1clhQcDIzMk0zZDlGcENSWm81ck1IcTlHTlYtZVo1Wld6bVJjSWJReUc4Vy1LOXpyZWNBdGgwS29IOXZrS0c0OFFiSDdJOGxjc1VtbDFReXFqdUUwSEczcQ?oc=5",
+      "date": "2026-12-27",
+      "publisher": "Infoseek",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "国頭村奥で8.9度 沖縄、冬の寒さ続く 25観測地点中20地点で今季最低気温 (沖縄タイムス)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnVpWmFLY01Ib3VVZG1sUGF0WWxxUU5yTmVXNk1LMzE0bjQ4ZWpPamxZVGF2S3FOLW0tOFZZQ0JPZF9rbHZubTIxeUg1N0txQlF5V19DUGdsaGpicTZ2Q1dYTmV2VDcyZlNhTEpzaFlHRUJSRE96bk02eFVqWi1FRElpbkl0QXJHdVNhSU13?oc=5",
+      "date": "2026-12-28",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "国頭の展示施設「クイナの森」、ヤンバルクイナ「3代目」の愛称募集へ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rZ1ZiX0V4ZVJBaEFlX2djOXcyMnJwdkdqTmVmSEJ0eFRQLWF4NkszYzdCTGN4dlMyY3UyVDJ4VXRCMkZhVWF2a0dldEY0Z2RnTHc?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「ヤンバルクイナ生態展示学習施設 クイナの森」が展示するヤンバルクイナ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ySFpHUnVXbUNmRXR4cDJCcEJjcWRTY0pfMnlCVVB1dW1uQjZDN015TkF1MnNET1FxZVJEU1lpSi1VQW02WHYxYVNBNm4zUTI3dnVaUTln?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「ヤンバルクイナ生態展示学習施設」が愛称を募集するヤンバルクイナ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTU0luRkFucmphS1BEVlhJS281Ymh4eWFCUkF2NTNDQ1JweGU0M3JOQlpsN2pLR0l4NVRHLUxUY2RQQ1l1RlFpMFZ4WGpvQnM3RTJVN2d3?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「ワオ！」寒い！ 国頭村奥で10．6度 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUVFPbWxiQ2tHSzRON0xsRzFDSzhPRXFRZDZFZzkwUlFfWUhCSk1UQkl1MUR0UER1Q3hILTVaVmIwWXFnNnlvbllhNXhWQnRjNTdLOHVKTld1MnBfeTNoR1QtVUxVc2NXaUxTYUZ3?oc=5",
+      "date": "2026-12-27",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「ヤンバルクイナ生態展示学習施設」で展示されている3代目のヤンバルクイナ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10dEY0TmlHbko3UFlBZDJETmQ5N0FVWHZUT3BYTy1FNUFTRE5Mc0lHUlh4bHFrR0pHeWxnQ1VaTEFucURuVzh2enBINUU1Y2l5RmZpaGF3?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
     {
       "title": "寒さに負けず 子ら元気 今季最低 国頭村奥で８．９度",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdTlDR1dpMXdwSER2M0NvalhiUGhGbktoZFFMdUlKSnMtTDFsQnZHUmhBbktXVUh4d2MtNDktM1RXQ1ZmRlpFN1lqcnJQd2hBWkJIdGt6SG1WVGFvTEFkUw?oc=5",

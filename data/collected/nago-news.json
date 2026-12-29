@@ -9,8 +9,183 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-28T01:43:27.264Z",
+  "lastFetchedAt": "2026-12-29T04:01:37.021Z",
   "items": [
+    {
+      "title": "名護市が水道料金、値上げへ 年間3700円増 6月検針から 沖縄（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TU3EySGVfWkJXcU9vdGlIUjd4SXpHdU5NYlhTTUd3RmE0MXA0RWRrNi0wZkV0WDFqcVRFU1pWOXR3ZldYZE41Nm5RNlNnZ0VTbXRyWm43cW15UVhYc0FSZnRkRFVrZkxjb2tpbm5oWHpNcjQyUmRfMGZRUG1veXc?oc=5",
+      "date": "2026-12-29",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "名護市と連携し防災教育に意欲 ドコモ損保 小野社長",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zX3R2RmtDeUl5T25YdmVUQ1N0VFNSVzk0bjAzVlVxRTBiaG9tejJRNFBxa2xiclFHR2F5ZE0wX2pCWEllSjNmVlJBMFM5WkQyanFZa01zd25VelpTSFE?oc=5",
+      "date": "2026-12-29",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "名護市が水道料金、値上げへ 年間3700円増 6月検針から 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03YVZocjdJWkZ5R05TWUJ2dkY2YVZOdW9uNE9WdjVjbDlUSUpiMUl1Mk9fektqbFd5aWJSYnM0Ml9TejZIUjdPQkQxQQ?oc=5",
+      "date": "2026-12-29",
+      "publisher": "47NEWS",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "非核堅持求め 意見書を可決 名護議会 全会一致で",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RcGdaUFBJRGJIVFlmbjd0S1ZBdjRzX1ktYWZLWE0xeXF4VG9vel9XLVFoTklfWEZHTl9HZm1XSC02dlgyTTNPQkZ5MWdYdTNoWHhFc1Y1OHMyRDNqaUE?oc=5",
+      "date": "2026-12-29",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "名護市が水道料金値上げへ 年間3700円増 6月検針から",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OaW5pT0RJSF84X2dSVXdidWhLTWRSNlREOEl4eHBTYVVma2NHcGhVOW9uLXVaaXBiajVIMkp2MWVQaGpCSEE1RDNORnhpOXRWM2JWTFA3OEl2aElDRERSYQ?oc=5",
+      "date": "2026-12-29",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "丸山希が３位 Ｗ杯ジャンプ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ic21lUzQ3NVlMSmNDWHpkZVV4VTMyUGt6ZnpJQmFTXzJnWGRiLUxYWTl4cXdKenVPVXRtZ2ItS05nZVl3M3BmRzQtdDBKVjczQk5SVw?oc=5",
+      "date": "2026-12-29",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "屋部と移民の歴史学ぶ 名護、「眉屋私記文学碑」上映",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aWV9qa0QzaF91ek0tejFxb0k5WHBKcTlaTkpoQzh2Slc5WWNxdkpoa1hNbzR6d19UQW5GNzA4LWRDMzlHdThCOW13NjBhT0k4MlRyMTdORk01RWx1R2c?oc=5",
+      "date": "2026-12-29",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「キューバに手を出すな」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aV184dmxkQ0dRMUJldXk5SzR2cE5jY2I0WVpId1NLSmtiVm82U0M3dGE5VDJFa2M5UEtUakxPZ1FnN0k0alk2bkgxeWRnXzZxcEc5SA?oc=5",
+      "date": "2026-12-29",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "毎年、無料で年越しそば 名護・加藤智子さん カラオケカフェおんぷ 地域の笑顔励みに",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuc29Bd19NQWNLcVg3Z25oRktTby0xMmpjdGNqT1dISEhRNFgxdFB6cFkwVzF1MzBtTGFfblhwUWhaUXlzdC05N29LTlZVUTFkUlB2b014eE9NdWNnSmc?oc=5",
+      "date": "2026-12-29",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "政府、名護交付金で新制度 辺野古移設の地元理解狙い",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BN1pVZWRpajRFMXdlS2hTYWxLVVF6MDRyaHZaZFpFbC1YVDUtVEVHZTRqNHpEdlVrLW9ZOExCNkVQZ05xbTdiNzFCdDNRUHl5ZXlB?oc=5",
+      "date": "2026-12-25",
+      "publisher": "東京新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "三浦のエキシビション",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DYjNLR1RPcHNFUkR0TTNKNFhBM0ctN0FPQUkxTlYwS3g5YkhyeVZSbzljRzNXZU9xU1hTTzc2cUFhbTJPN1QyM2haRElYRUpubGJieA?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "商工中金、「よっちゃんイカ」買収",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94RmpLVy1PcTVFS3RrNzRzaWJha2pVRFZtWm5rMDFwTTFmZHVFT194cVgyWHBoT1ZCZEdOeGNKeEdFN3g3Vm9maVozN2g0eEw5VTlLWQ?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "女子は東海大福岡が初優勝",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlVVFYUlc4U2JBOEFVRWp1TXpDcGhoR3p4dEFuVjhraThrZjdpMnNkNlBIZW1aZW4zV2MxdEZyYk0wMjh5NDN0c2l4STlaa1pya3BFVQ?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "政府、名護交付金で新制度",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwRWNZRmxrdFdDaUNxclhNZ3E1a0lMcWdYOXdhaXhNenBSNVFiRUZ5YzJOOVh6ZkIxOFlFZHBZMWduY0tKYXFxRi12d2s4VDBFUks2Mm1yTQ?oc=5",
+      "date": "2026-12-25",
+      "publisher": "埼玉新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "一足早く除夜の鐘",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tbXhoRS1aM21PRUlBTkFWMkplMktsampzMmpwYUw1amhDVkxvT1QyY2tGX1VtMDJKOFMxSDRtdGMtWWJmaFUzQU82LUpBMERfWE12VQ?oc=5",
+      "date": "2026-12-27",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "奄美の石材搬入 県に延期を要請 環境保全2団体",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Da1BPak1pT3U4MTJMdFVEX0NYUEZpd1F0bHVNNmVoQURMSEZTVkE5S1ZKbkZJNXh3UTZSdUtub29Rb2NMaWk3djhwenpHN3diSmxrYVJwdnFkVnR4VUE?oc=5",
+      "date": "2026-12-28",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "Ｇ大阪が決勝進出 天皇杯サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xZ1Z5YlJFNTdDc3dhNlJhdkl4WUVsUUlETE9lM2lVRlh4OVlsdmNRT2hQSmNtdHJuMG85NkJLazdteC12T3pWY08zaVAxQ0dfRWh4LQ?oc=5",
+      "date": "2026-12-27",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "鹿島が決勝進出 天皇杯サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YcHRKam1TbURUMEpYRm9JNTZaZGNqdmJNU1lmRnc2N2FoYkdZS1lrWjhuYmYtVURlMzNlWDdNWmUyeXlOQlhxc0JfallRUEIyRnpPbg?oc=5",
+      "date": "2026-12-27",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "文科相の辞任について取材に応じる首相",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5USEFKRlhmZUpoRUUyMW1UajdPVllaWlhyVElSd1hGWlAweVp5OTdsWWloemRzYnJ6RWpVdGp6Q24zeGVPUjg1MUs2cXNybk1hVk1iNA?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "奈良岡功大が８強",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tTDc0cVlGQ3lIOUpsZ29rU1BEdEJJZVp4bHpiclJlTjVzNDdiMTBtV0NGajVfNExNZXNmS3BlNGI2YTB6eC1Gd00wMll3OUJfZDIyVQ?oc=5",
+      "date": "2026-12-27",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "鎌田大地がアシスト サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wYjZFTE5BYWJxWm10QmlSQzFuUldGZjNvZ2RITHJpdWtEMHRkYkl6NW0ycVBraUIzZzlhekJka3FQb19fWlZFQjNwam5TZVhUN1lsTA?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "クロワデュノール、ＧＩ５勝目",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05RVVRM1FTdll4SUo0RUdDdmVNR043a1JFc1pqRDhhbXlKNl9KVGxOM19CZUJNTWJNVWNTOW15N0NmdGRwQ2V0LVp4SVEzbTkzRzlYcg?oc=5",
+      "date": "2026-12-27",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "「ヤンバルクイナ生態展示学習施設」で展示されている3代目のヤンバルクイナ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10dEY0TmlHbko3UFlBZDJETmQ5N0FVWHZUT3BYTy1FNUFTRE5Mc0lHUlh4bHFrR0pHeWxnQ1VaTEFucURuVzh2enBINUU1Y2l5RmZpaGF3?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "辞表を提出し取材に応じる関文科相",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uU25tVllrMndWQk9EZ1pmUW8wbjAzdEVpQ2prTElOQnBMaVQ3N0JDc01HU3YwQndPRTFueGd3eFFHQ1F1SnJkNmVqRkQ3M19tdUVOaQ?oc=5",
+      "date": "2026-12-28",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "title": "日本と地域を進化させる挑戦者に、名護で出会う。TSUNAGU CITYのプレカンファレンス「REGIONAL INNOVATORS FORUM 2027 in NAGO」1月28日開催、登壇者を公募",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSWNYcHBrN1JYbG96UVRkdG84UEhGMV9hT0tlakhFVGdDQlRpTDEybnJfb2FwQnNkYVhyc2QzTG5xY2c2NldDT08zLUxPc0dOZmJNaHB6bUwzVHlMSm5wQ3piMG05Q1JSQnp3?oc=5",
+      "date": "2026-12-03",
+      "publisher": "PR TIMES",
+      "firstSeen": "2026-12-29"
+    },
     {
       "title": "市郡対抗駅伝 8年ぶり復活 名護－県総 来月31日",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rSEpHZFloTWpiM1B4TXY1WWpDQWJwVVBpVG9nOXFGbHgwM09EakR0YTVGakNqTnl6aVJENllSQVRJMDdqYzRlYzlMaVB3LTZiT0ZGTWI3a1dMUnNLLXc?oc=5",
