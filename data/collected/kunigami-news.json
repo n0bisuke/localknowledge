@@ -9,8 +9,29 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-29T04:01:37.021Z",
+  "lastFetchedAt": "2026-12-30T02:17:04.531Z",
   "items": [
+    {
+      "title": "国頭の展示施設「クイナの森」、ヤンバルクイナ「3代目」の愛称募集へ（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUa1ZIU2FSQ1Jwcm1HOENBcnRyTVFlZXRCdlU5azloWEd1bnRZR09JVFBleDBzdWg1eE9fVHVIUHl6V2xfTUo0MXlnMFNNNmt0TVV3enp4UnJRTzJzb3lQWWZTTnhxYzd6R2JMbUFDZjRyS3R5VXF0YVYycExVWFU?oc=5",
+      "date": "2026-12-28",
+      "publisher": "Yahoo!ニュース",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "title": "寒さに負けず 子ら元気いっぱい 国頭・奥で今季最低8.9度 沖縄（27日）",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QVHJnczN1Qk83X09GWHl5b0w3R1pGaTJ6eVNiQ3g5QTB0MWM2VHBfVi1PUlFESkVrRUNoeWdiTEVqbllBa2xraExERG9jeDZFQW5sSmMxemdsODAwMUlGeHVvVVlWSDhvMFJfR0dB?oc=5",
+      "date": "2026-12-28",
+      "publisher": "au Webポータル",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "title": "元気よく５００人競技 国頭村老人・婦人スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkTXhTc0VpcWJHM2pXZTZzWWFtekpvRWxhSzdITU1tZ2I4SjFlVld0dUxKakJQc1RvekdSNzBPM2JjZVdJWVFuZm9fX255Rld3MkNONzFkR1hOQnYxWGc?oc=5",
+      "date": "2026-12-03",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2026-12-30"
+    },
     {
       "title": "水源を守り、赤土流出を防ぐ 沖縄・国頭村とコカ・コーラが進める森と海の保全活動",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjcUFpRU1ac213SndpN0hKV3dpckdWYzhPelFfZUlIeWc5T2RJMmhPd1hlY0c5NURVc0ktU0xGMVBTRmNZWGlyYlJBUllBNzJmOVhsdzRR?oc=5",
