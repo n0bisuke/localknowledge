@@ -9,8 +9,22 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%9B%BD%E9%A0%AD%E6%9D%91&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2026-12-31T01:58:53.408Z",
+  "lastFetchedAt": "2027-01-01T02:11:58.446Z",
   "items": [
+    {
+      "title": "「ナイジェリアの味を大好きな国頭で」 移住14年、奥間でタイガーナッツ栽培 故郷の味を世界へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JZ0V6V293RlhBekVuYWpxaU1VcUl3aWtFa25rVm9IQTUwTmNfNzN1b3Q4UFNjX3ZMYnAzd1BXMG5lZVdtenVuTzQ3MTlYanpTbkxqOC02SDE3b0tQQ1E?oc=5",
+      "date": "2027-01-01",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "title": "写真：一時は全校3人まで減った小学校 10年ぶり全学年そろう「すぐに仲良くなった」 沖縄・国頭村安波小学",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yT3ZJSnphYkh6a2RhejNvV0xwZXlCeDF1MGM0ZzFVOGdFSlh6WHp6M0NPX2ttVUtsQ0VHVmtORDExYVFnWThEaVRyRU9wc2tOMTBqNVc0M1JtQzgyTWxVbDhUZnFrZw?oc=5",
+      "date": "2026-12-31",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2027-01-01"
+    },
     {
       "title": "［年末2026 ハッピーニュースその後］来年も全学年ドッジボール 国頭安波小1～6年生そろう",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHbEtVTWU5VnBtckxrVnF0V3JYckJyNkpSQ3Z6ZGliTUxKQ2tfeloxMk92enNTLWVKZy1UUmgwSHhCLUstdFlJZGVPM2xTanc0YW5EOFh1NkF4X204UHc?oc=5",
