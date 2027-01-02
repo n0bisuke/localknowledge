@@ -9,8 +9,106 @@
   },
   "method": "feed",
   "feedUrl": "https://news.google.com/rss/search?q=%E5%90%8D%E8%AD%B7%E5%B8%82&hl=ja&gl=JP&ceid=JP:ja",
-  "lastFetchedAt": "2027-01-01T02:11:58.446Z",
+  "lastFetchedAt": "2027-01-02T02:14:00.266Z",
   "items": [
+    {
+      "title": "写真：那覇―名護間を1時間で結ぶ鉄軌道 沖縄県と国で構想に乖離 導入に向け調整役が鍵に",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EdlhDTnBBcDFQRUpsOHYybkVHTnVSLTFZZXVHclpJVm9OOFNfQUpqMTJwLVd4Ri1ZTFp6U0VLTmpOMW5mRHpVTF9EYzlucmVkMVdXWldxZGJfcXVtMGJRWExkLU9ldw?oc=5",
+      "date": "2027-01-01",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "那覇―名護間を1時間で結ぶ鉄軌道 沖縄県と国で構想に乖離 導入に向け調整役が鍵に",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3bFl4TzdRV2xpcnlwMEtMYTJ6X0t3ZGRreXpBZTdjUTVJVGtzRmhVR2VkcDFqZEVOelppSXNqakZMOTh6aGtNaU42Tk5PS2VHTVVEY1BocHRDOUhodWc?oc=5",
+      "date": "2027-01-01",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "自立支援型デイ®サービス「レッツ倶楽部名護宇茂佐」を沖縄県名護市で開業",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45OHUzaVU3WXdkVGYyQWtFX0t5VFBJY0VOeEYyOFhrUW5kMlJHSWpOeDFOeDVYdmNXdWtvb0MxUnR0Q014SnJWRXJLTlZhbGlieHFFT1FRaW5sV3VERzM2azVxREFWZVpQNjBv?oc=5",
+      "date": "2027-01-01",
+      "publisher": "PR TIMES",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "米イスラエルがイラン再攻撃",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UZUFqcUVjbTB3TTVjVFgxVnRNaFlRQU5lS1pYNTJnRjlPRDQ3VF8tT3ZraWZZUEFDZjJ3YkVqSFZta2Z3dGtBYnZLVHFtam4yNFotLQ?oc=5",
+      "date": "2027-01-02",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "朝市通りで黙とうする人たち",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zQnRJZHVKdGFURnVycWNwNnJBZjQtc2w2WG5vQ1Y3UWdCT1dJVE1aV3plWHlJZ2E4Xy05aGo5cVRlQjRrY2MtNDQ4bHBYbVM3MTJmaw?oc=5",
+      "date": "2027-01-01",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "辺野古の浜、平和願う元日 「初御拝」で一年の安全祈る 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zd1piVU5XQmpSUzlubXp0U0g1LUpHaW5tWkhZd0NROWk4cFRscElXV1BZSE1hREQ5ZzJ1WU1VVEsyRXkyNUVvc1pYSERuQlJHQS1rWHdjTGIzWjQ?oc=5",
+      "date": "2027-01-01",
+      "publisher": "琉球新報デジタル",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "コウトウシラン ピンク色映える 名護市中山",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZGRfbFIyUEVQeWpSYUJYYmdNU2lncVU2WGtWenBmWndQSmhMVmYyTWhSRWxwM0Q1NkpuSDFfb1Y1MzRsckxrTFZTWTlCTkxBcEY3b0ZmSHg2Q1NwNXc?oc=5",
+      "date": "2026-12-24",
+      "publisher": "沖縄タイムス社",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "名護市安部オスプレイ墜落事故から１０年",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOSVdOSkZoYXZTUkg0VTVKNnQySTJDQnFvb0RCbGROemZ4OUxCTDBROGdYMkdQRF9zVDJSc1hPQlJmUGgtN2sxSTlYamJDcG5lY0szMjFJQkZJdw?oc=5",
+      "date": "2026-12-14",
+      "publisher": "QAB 琉球朝日放送",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "高市首相が年頭所感",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sQ1BBc0pCbHMwUWhrS2hmd3dvelRiYU5DOHRnMXZEX3F0VVd3ZFpzRDZrMmZrc19rbzZzZGdVS3ZiTjRfLU44R2JfRGpKbDh5V1lqbw?oc=5",
+      "date": "2027-01-01",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "喜ぶ丁俊晴 高校サッカー",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GN29lX3FUUjdydGpEOUtubGxIakFubEc0S1htVDFMUEh2enI1ZjBZalBmbi1BSkwzTkJ5c0N6Q0ktWVZVenpMSkJMeG9EMnFVS0I2Xw?oc=5",
+      "date": "2026-12-31",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "歌唱する純烈とモナキ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yNVNlbHpPTEZuZFQtUUYxWVZDNjZHY19qd25PeUlETkN2dmcwQWp6YzM1QUhkOGdqb0RIbmFxRkQ3TTJidExKQmZYOHRnaGQ0VzBJOA?oc=5",
+      "date": "2027-01-01",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "歌唱するＴ．Ｍ．Ｒｅｖｏｌｕｔｉｏｎ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3TUpVSUQ4THk1OC1jVlpRNWNjV25uQnBONjZwSDFmN2puMUNFeGdKSjdrS21vOVo2Y0pJSlZRcUc4Zkxzd3gxOWE1czlUa2FoSzFCTg?oc=5",
+      "date": "2027-01-01",
+      "publisher": "やんばる経済新聞",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "【波浪警報】沖縄県・那覇市、宜野湾市、浦添市などに発表 15:35時点",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nd3MzNkVsTkV3aGs3R0R1ZmM0eDJEbnhVaUhSa0t5VVlKOF85TlJwcVhQcjJ1S1R5QlRCUk96TVJPbGlZbzNhN3NwbGlKRC1FUktaVG9BVy1JTF9F?oc=5",
+      "date": "2027-01-01",
+      "publisher": "Infoseek",
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "title": "政府、名護市に交付金継続へ 辺野古移設、理解獲得狙う | | 全国のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWTZQMFQxb1kzYlotTk90bGJSdFZFTTNReXBmOWt1R3YyeFAxMHoxeFNpdUhadUpjcDhOT2gxN2dRMHVfdU5jY3g3d3pEdnI5TUxEZjln?oc=5",
+      "date": "2026-12-15",
+      "publisher": "佐賀新聞",
+      "firstSeen": "2027-01-02"
+    },
     {
       "title": "新年へお守り作り奮闘 名護の仲尾次・川上・呉我・田井等 羽地米込め交通安全祈願 メェでたい1年願って",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxZ1FSSXV2VFdPR1hpSGhBZTdWUjJzblk0dmY3UjFxVUxWLXVqVHJBUE1feXYwYjJGNTA4UktTVTdldHdJMm5yb2NoZThtXzV3ekR0YWN4V1RuYll3anc?oc=5",
